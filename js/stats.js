@@ -513,7 +513,9 @@ let guAssists    = {};   // player_id → number
 let guGeel       = {};   // player_id → number
 let guRood       = {};   // player_id → number
 let guMotm       = new Set(); // Set of player_ids (multiple MOTM allowed)
-let guIsThuis    = true; // home (true) or away (false)
+let guAangemeld  = new Set(); // Set of player_ids who signed up before the match
+let guAanmeldOk  = true;      // false when the aanmeldingen table is missing
+let guIsThuis   = true; // home (true) or away (false)
 let guIsFriendly = false; // friendly game (excluded from all statistics)
 
 async function guLoadPlayers() {
@@ -589,13 +591,18 @@ async function guLoadMatchData() {
   document.getElementById('gu-score-right').value = isThuis ? st : sd;
 
   // Load existing stats for this match
-  const [aanwRes, doelRes, assRes, kaartRes, motmRes] = await Promise.all([
+  const [aanwRes, doelRes, assRes, kaartRes, motmRes, aanmRes] = await Promise.all([
     supabaseClient.from('aanwezigheid').select('player_id, status').eq('match_id', matchId),
     supabaseClient.from('doelpunten').select('player_id, aantal').eq('match_id', matchId),
     supabaseClient.from('assists').select('player_id, aantal').eq('match_id', matchId),
     supabaseClient.from('kaarten').select('player_id, geel, rood').eq('match_id', matchId),
     supabaseClient.from('motm').select('player_id').eq('match_id', matchId),
+    supabaseClient.from('aanmeldingen').select('player_id').eq('match_id', matchId),
   ]);
+
+  // aanmeldingen is optional: if the migration hasn't run yet, keep the rest working
+  guAanmeldOk = !aanmRes.error;
+  guAangemeld = new Set((aanmRes.data || []).map(r => r.player_id));
 
   (aanwRes.data  || []).forEach(r => { guAttendance[r.player_id] = r.status; });
   (doelRes.data  || []).forEach(r => { guGoals[r.player_id]      = r.aantal; });
@@ -607,7 +614,7 @@ async function guLoadMatchData() {
 }
 
 function guResetState() {
-  guAttendance = {}; guGoals = {}; guAssists = {}; guGeel = {}; guRood = {}; guMotm = new Set(); guIsThuis = true; guIsFriendly = false;
+  guAttendance = {}; guGoals = {}; guAssists = {}; guGeel = {}; guRood = {}; guMotm = new Set(); guAangemeld = new Set(); guIsThuis = true; guIsFriendly = false;
 }
 
 function guSetFriendly(val) {
@@ -647,6 +654,10 @@ function guRenderTable() {
     return;
   }
 
+  // Wissel % this season, from the already-loaded season stats
+  const wisselByPlayer = {};
+  (statsData || []).forEach(s => { wisselByPlayer[s.player_id] = s; });
+
   div.innerHTML = `
     <div id="gu-summary"
          style="position:sticky;top:-1rem;z-index:20;background:#fff;margin:0 -1rem .5rem;padding:.5rem 1rem;
@@ -656,6 +667,10 @@ function guRenderTable() {
         <thead style="background:#a00a30;color:#fff">
           <tr>
             <th style="min-width:110px">Speler</th>
+            <th class="text-center" style="white-space:nowrap"
+                title="Heeft zich voor deze match aangemeld">Aangem.</th>
+            <th class="text-center" style="white-space:nowrap"
+                title="Wisselpercentage dit seizoen (enkel matchen met ≥ 11 spelers, zonder keeperbeurten)">Wissel %</th>
             <th class="text-center" style="white-space:nowrap">Aanw.</th>
             <th class="text-center">⚽</th>
             <th class="text-center">🅰</th>
@@ -678,8 +693,23 @@ function guRenderTable() {
                        font-size:.7rem;padding:0;line-height:1;"
                 title="${label}" onclick="guToggleAanw('${p.id}','${v}')">${icon}</button>`;
             }).join('');
+            const aangemeld = guAangemeld.has(p.id);
+            const ws = wisselByPlayer[p.id];
+            const wPct = ws?.wissel_pct;
+            const wColor = wPct == null ? '#999' : wPct >= 50 ? '#dc3545' : wPct >= 25 ? '#fd7e14' : '#198754';
+            const wTip = ws ? `${ws.gewisseld} keer gewisseld op ${ws.gespeeld} gespeelde matchen dit seizoen`
+                            : 'Nog niet gespeeld dit seizoen';
             return `<tr>
-              <td style="min-width:110px;font-size:.9rem;vertical-align:middle;white-space:nowrap">${p.naam}</td>
+              <td style="min-width:110px;font-size:.9rem;vertical-align:middle;white-space:nowrap;
+                         ${aangemeld ? 'background:#e8f5e9;font-weight:600' : ''}">${p.naam}</td>
+              <td class="text-center" style="vertical-align:middle">
+                <input type="checkbox" ${aangemeld ? 'checked' : ''} ${guAanmeldOk ? '' : 'disabled'}
+                       title="${guAanmeldOk ? 'Aangemeld voor deze match' : 'Voer eerst add_aanmeldingen.sql uit in Supabase'}"
+                       onchange="guToggleAangemeld('${p.id}', this.checked)"
+                       style="width:16px;height:16px;cursor:pointer">
+              </td>
+              <td class="text-center" style="vertical-align:middle;white-space:nowrap;color:${wColor};font-weight:600"
+                  title="${wTip}">${wPct == null ? '–' : wPct + '%'}</td>
               <td class="text-center" style="vertical-align:middle">
                 <div class="d-flex gap-1 justify-content-center">${aanwBtns}</div>
               </td>
@@ -757,6 +787,8 @@ function guUpdateTotals() {
   const sep = '<span class="text-muted mx-1">·</span>';
   tf.innerHTML = `
     <div class="d-flex flex-wrap align-items-center gap-1" style="font-size:.85rem">
+      <strong title="Aangemeld voor deze match">📋 ${ids.filter(id => guAangemeld.has(id)).length} aangemeld</strong>
+      <span class="text-muted mx-1">·</span>
       <strong>${aanwezig} aanwezig</strong>
       <span class="text-muted">(${gespeeld} gespeeld)</span>
       <span class="ms-1 d-flex gap-2 flex-wrap">${statusBits}</span>
@@ -773,6 +805,12 @@ function guUpdateTotals() {
 function guToggleAanw(playerId, status) {
   // Toggle off if clicking same button again
   guAttendance[playerId] = guAttendance[playerId] === status ? null : status;
+  guRenderTable();
+}
+
+function guToggleAangemeld(playerId, checked) {
+  if (checked) guAangemeld.add(playerId);
+  else         guAangemeld.delete(playerId);
   guRenderTable();
 }
 
@@ -868,10 +906,19 @@ async function guSaveAll() {
       supabaseClient.from('assists').delete().eq('match_id', matchId),
       supabaseClient.from('kaarten').delete().eq('match_id', matchId),
       supabaseClient.from('motm').delete().eq('match_id', matchId),
+      guAanmeldOk ? supabaseClient.from('aanmeldingen').delete().eq('match_id', matchId) : null,
     ]);
 
     // Phase 3: insert the current values
     const insertOps = [];
+
+    // Aanmeldingen (who signed up before the match)
+    if (guAanmeldOk && guAangemeld.size > 0) {
+      const aanmRecords = guPlayers.filter(p => guAangemeld.has(p.id))
+        .map(p => ({ match_id: matchId, player_id: p.id }));
+      if (aanmRecords.length)
+        insertOps.push(supabaseClient.from('aanmeldingen').insert(aanmRecords));
+    }
 
     // Attendance
     const aanwRecords = guPlayers
@@ -904,7 +951,9 @@ async function guSaveAll() {
       insertOps.push(supabaseClient.from('motm').insert(motmRecords));
     }
 
-    await Promise.all(insertOps);
+    const insertResults = await Promise.all(insertOps);
+    const insertErr = insertResults.find(r => r && r.error);
+    if (insertErr) throw new Error(insertErr.error.message);
 
     // Show success + sync historical stats + refresh display
     guShowMsg('✓ Statistieken opgeslagen!', 'success');
