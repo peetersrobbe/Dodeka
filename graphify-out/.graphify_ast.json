@@ -1,0 +1,6280 @@
+{
+  "nodes": [
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303",
+      "label": "azure-static-web-apps-red-grass-024004303.yml",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_on",
+      "label": "on",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_on_push",
+      "label": "push",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_push_branches",
+      "label": "branches",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_on_pull_request",
+      "label": "pull_request",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_pull_request_types",
+      "label": "types",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_pull_request_branches",
+      "label": "branches",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L9",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs",
+      "label": "jobs",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_build_and_deploy_job",
+      "label": "build_and_deploy_job",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_if",
+      "label": "if",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_runs_on",
+      "label": "runs-on",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "label": "steps",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_uses",
+      "label": "uses",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "label": "with",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_with_submodules",
+      "label": "submodules",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_with_azure_static_web_apps_api_token",
+      "label": "azure_static_web_apps_api_token",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_with_repo_token",
+      "label": "repo_token",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_with_action",
+      "label": "action",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_with_app_location",
+      "label": "app_location",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L30",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_with_api_location",
+      "label": "api_location",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_with_output_location",
+      "label": "output_location",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_close_pull_request_job",
+      "label": "close_pull_request_job",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L35",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_if",
+      "label": "if",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_runs_on",
+      "label": "runs-on",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L37",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L38",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_steps",
+      "label": "steps",
+      "file_type": "code",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive",
+      "label": "keep-supabase-alive.yml",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_on",
+      "label": "on",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_on_schedule",
+      "label": "schedule",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_schedule_cron",
+      "label": "cron",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_on_workflow_dispatch",
+      "label": "workflow_dispatch",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_jobs",
+      "label": "jobs",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_jobs_ping",
+      "label": "ping",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_ping_runs_on",
+      "label": "runs-on",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_ping_steps",
+      "label": "steps",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_steps_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_keep_supabase_alive_steps_run",
+      "label": "run",
+      "file_type": "code",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv",
+      "label": "sync-kavvv.yml",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L11",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_on",
+      "label": "on",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_on_schedule",
+      "label": "schedule",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_schedule_cron",
+      "label": "cron",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_on_workflow_dispatch",
+      "label": "workflow_dispatch",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_jobs",
+      "label": "jobs",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_jobs_sync",
+      "label": "sync",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_sync_runs_on",
+      "label": "runs-on",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_sync_steps",
+      "label": "steps",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_steps_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_steps_uses",
+      "label": "uses",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L23",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_steps_with",
+      "label": "with",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_with_python_version",
+      "label": "python-version",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_steps_run",
+      "label": "run",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_steps_env",
+      "label": "env",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L34",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_env_supabase_url",
+      "label": "SUPABASE_URL",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L35",
+      "_origin": "ast"
+    },
+    {
+      "id": "github_workflows_sync_kavvv_env_supabase_service_role_key",
+      "label": "SUPABASE_SERVICE_ROLE_KEY",
+      "file_type": "code",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "fastapi_python_script",
+      "label": "fastapi_python_script.py",
+      "file_type": "code",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "get",
+      "label": "get",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "fastapi_python_script_get_basic_form",
+      "label": "get_basic_form()",
+      "file_type": "code",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L14",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "request",
+      "label": "Request",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "post",
+      "label": "post",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "fastapi_python_script_post_basic_form",
+      "label": "post_basic_form()",
+      "file_type": "code",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L18",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin",
+      "label": "admin.js",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_seasons",
+      "label": "seasons",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_players",
+      "label": "players",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_users",
+      "label": "users",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_adminids",
+      "label": "adminIds",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_showsection",
+      "label": "showSection()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L35",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_loadseasons",
+      "label": "loadSeasons()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L49",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_renderseasonsadmin",
+      "label": "renderSeasonsAdmin()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L65",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_openseasonmodal",
+      "label": "openSeasonModal()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L78",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_editseason",
+      "label": "editSeason()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L85",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_saveseason",
+      "label": "saveSeason()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L93",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_deleteseason",
+      "label": "deleteSeason()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L112",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_loadplayers",
+      "label": "loadPlayers()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L121",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_renderplayersadmin",
+      "label": "renderPlayersAdmin()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L126",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_updateplayerseason",
+      "label": "updatePlayerSeason()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L168",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_toggleplayeractive",
+      "label": "togglePlayerActive()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L177",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_openplayermodal",
+      "label": "openPlayerModal()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L184",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_editplayer",
+      "label": "editPlayer()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L194",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_formatnaam",
+      "label": "formatNaam()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L206",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_saveplayer",
+      "label": "savePlayer()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L211",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_deleteplayer",
+      "label": "deletePlayer()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L233",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_loadmatchesadmin",
+      "label": "loadMatchesAdmin()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L242",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_openmatchmodal",
+      "label": "openMatchModal()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L273",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_editmatch",
+      "label": "editMatch()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L286",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_savematch",
+      "label": "saveMatch()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L301",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_deletematch",
+      "label": "deleteMatch()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L323",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_syncseasonselects",
+      "label": "syncSeasonSelects()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L331",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_statsmatches",
+      "label": "statsMatches",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L341",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_updateadminstatstotals",
+      "label": "updateAdminStatsTotals()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L343",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_loadmatchesforstats",
+      "label": "loadMatchesForStats()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L393",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_loadmatchstats",
+      "label": "loadMatchStats()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L406",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_setaanw",
+      "label": "setAanw()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L496",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_savestatfield",
+      "label": "saveStatField()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L514",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_savekaart",
+      "label": "saveKaart()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L528",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_savemotm",
+      "label": "saveMOTM()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L537",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_parseintornull",
+      "label": "parseIntOrNull()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L547",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_loadusers",
+      "label": "loadUsers()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L553",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_renderusersadmin",
+      "label": "renderUsersAdmin()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L565",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_toggleadmin",
+      "label": "toggleAdmin()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L613",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_signout",
+      "label": "signOut()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L628",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_admin_showtoast",
+      "label": "showToast()",
+      "file_type": "code",
+      "source_file": "js/admin.js",
+      "source_location": "L633",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats",
+      "label": "stats.js",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_allseasons",
+      "label": "allSeasons",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_statsdata",
+      "label": "statsData",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_checkauthstate",
+      "label": "checkAuthState()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L43",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_signout",
+      "label": "signOut()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L72",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_loadseasons",
+      "label": "loadSeasons()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L78",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_renderseasonbuttons",
+      "label": "renderSeasonButtons()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L98",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_selectseason_id",
+      "label": "selectSeason_id()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L113",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_selectallseasons",
+      "label": "selectAllSeasons()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L118",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_selectseason",
+      "label": "selectSeason()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L142",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_loadstats",
+      "label": "loadStats()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L165",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_loadallstats",
+      "label": "loadAllStats()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L251",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_renderstats",
+      "label": "renderStats()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L305",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_exportstats",
+      "label": "exportStats()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L346",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_loadmatches",
+      "label": "loadMatches()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L400",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guopenmatch",
+      "label": "guOpenMatch()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L464",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_loadstandings",
+      "label": "loadStandings()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L481",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guplayers",
+      "label": "guPlayers",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L509",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guattendance",
+      "label": "guAttendance",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L510",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gugoals",
+      "label": "guGoals",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L511",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guassists",
+      "label": "guAssists",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L512",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gugeel",
+      "label": "guGeel",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L513",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gurood",
+      "label": "guRood",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L514",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gumotm",
+      "label": "guMotm",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L515",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guloadplayers",
+      "label": "guLoadPlayers()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L519",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guopen",
+      "label": "guOpen()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L535",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guloadmatchdata",
+      "label": "guLoadMatchData()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L571",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guresetstate",
+      "label": "guResetState()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L609",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gusetfriendly",
+      "label": "guSetFriendly()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L613",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gusetthuis",
+      "label": "guSetThuis()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L619",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gu_statuses",
+      "label": "GU_STATUSES",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L635",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gurendertable",
+      "label": "guRenderTable()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L643",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_guupdatetotals",
+      "label": "guUpdateTotals()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L722",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gutoggleaanw",
+      "label": "guToggleAanw()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L773",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gutogglemotm",
+      "label": "guToggleMotm()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L779",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_refreshhistoricalstatsforseason",
+      "label": "refreshHistoricalStatsForSeason()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L786",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gusaveall",
+      "label": "guSaveAll()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L839",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_gushowmsg",
+      "label": "guShowMsg()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L924",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_last5_status_meta",
+      "label": "LAST5_STATUS_META",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L934",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_last5_played_statuses",
+      "label": "LAST5_PLAYED_STATUSES",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L939",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_loadlast5",
+      "label": "loadLast5()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L941",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_renderlast5",
+      "label": "renderLast5()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1036",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_exportlast5",
+      "label": "exportLast5()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1092",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_setlast5sort",
+      "label": "setLast5Sort()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1141",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_invalidatelast5cache",
+      "label": "invalidateLast5Cache()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1150",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_showspinner",
+      "label": "showSpinner()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1153",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_showdberror",
+      "label": "showDbError()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1157",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_showerror",
+      "label": "showError()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1165",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_plallplayers",
+      "label": "plAllPlayers",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1174",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_plopen",
+      "label": "plOpen()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1176",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_plload",
+      "label": "plLoad()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1180",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_plrender",
+      "label": "plRender()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1195",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_stats_pltoggle",
+      "label": "plToggle()",
+      "file_type": "code",
+      "source_file": "js/stats.js",
+      "source_location": "L1222",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "js_supabase_config",
+      "label": "supabase-config.js",
+      "file_type": "code",
+      "source_file": "js/supabase-config.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_supabase_config_supabaseclient",
+      "label": "supabaseClient",
+      "file_type": "code",
+      "source_file": "js/supabase-config.js",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "js_supabase_config_rationale_6",
+      "label": "IMPORTANT: The ANON key is safe to commit.",
+      "file_type": "rationale",
+      "source_file": "js/supabase-config.js",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database",
+      "label": "seed_database.py",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_format_naam",
+      "label": "format_naam()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L79",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_get_or_create_player",
+      "label": "get_or_create_player()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L84",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_get_or_create_season",
+      "label": "get_or_create_season()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L100",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_parse_date",
+      "label": "parse_date()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L116",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_parse_score",
+      "label": "parse_score()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L152",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_import_season_sheet",
+      "label": "import_season_sheet()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L177",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_import_goals_sheet",
+      "label": "import_goals_sheet()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L295",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_import_assists_sheet",
+      "label": "import_assists_sheet()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L362",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_import_cards_sheet",
+      "label": "import_cards_sheet()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L410",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_import_motm_sheet",
+      "label": "import_motm_sheet()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L458",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L506",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_rationale_1",
+      "label": "DODEKA SPORT – Database Seeder (v2) Re-imports all historical statistics from…",
+      "file_type": "rationale",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_rationale_80",
+      "label": "VAN DEN BOSCH Robbe' -> 'Van Den Bosch Robbe",
+      "file_type": "rationale",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L80",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_rationale_117",
+      "label": "Return 'YYYY-MM-DD' string or None.",
+      "file_type": "rationale",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L117",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_rationale_153",
+      "label": "Parse score string and return (score_dodeka, score_tegenstander). Score is…",
+      "file_type": "rationale",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L153",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_rationale_178",
+      "label": "Parse a season attendance sheet and upsert matches + aanwezigheid.",
+      "file_type": "rationale",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L178",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_seed_database_rationale_296",
+      "label": "Sheet layout: Row 1: scores Row 2: opponents Row 3: NAAM + dates Row 4+: player…",
+      "file_type": "rationale",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L296",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv",
+      "label": "sync_kavvv.py",
+      "file_type": "code",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv_get_client",
+      "label": "get_client()",
+      "file_type": "code",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L33",
+      "_py_return_type": "Client",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "client",
+      "label": "Client",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv_get_current_season",
+      "label": "get_current_season()",
+      "file_type": "code",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L41",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv_parse_score",
+      "label": "parse_score()",
+      "file_type": "code",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L46",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv_scrape_standings",
+      "label": "scrape_standings()",
+      "file_type": "code",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L55",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv_scrape_results",
+      "label": "scrape_results()",
+      "file_type": "code",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L118",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv_rationale_1",
+      "label": "DODEKA SPORT – KAVVV Scraper Scrapes uitslagen.vriendenclubsantwerpen.be for…",
+      "file_type": "rationale",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_sync_kavvv_rationale_47",
+      "label": "Parse '3-1' into (3, 1). Returns (None, None) if not valid.",
+      "file_type": "rationale",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_2026_2027_matches",
+      "label": "add_2026_2027_matches.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_2026_2027_matches.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_admin",
+      "label": "add_admin.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_admin.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_attendance_to_historical_stats",
+      "label": "add_attendance_to_historical_stats.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_attendance_to_historical_stats.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_friendly_matches",
+      "label": "add_friendly_matches.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_friendly_matches.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_historical_season_stats",
+      "label": "add_historical_season_stats.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_historical_season_stats.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_historical_season_stats_historical_season_stats",
+      "label": "historical_season_stats",
+      "file_type": "code",
+      "source_file": "supabase/add_historical_season_stats.sql",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_keeper_status",
+      "label": "add_keeper_status.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_keeper_status_season_player_stats",
+      "label": "season_player_stats",
+      "file_type": "code",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_keeper_to_aanwezigheid",
+      "label": "add_keeper_to_aanwezigheid.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_keeper_to_aanwezigheid.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_multiple_motm",
+      "label": "add_multiple_motm.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_multiple_motm.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_player_seasons",
+      "label": "add_player_seasons.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_player_seasons.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_uitslag_field",
+      "label": "add_uitslag_field.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_uitslag_field.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_user_profiles",
+      "label": "add_user_profiles.sql",
+      "file_type": "code",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_user_profiles_profiles",
+      "label": "profiles",
+      "file_type": "code",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_user_profiles_sql_auth_users",
+      "label": "auth.users",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_user_profiles_handle_new_user",
+      "label": "handle_new_user()",
+      "file_type": "code",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_add_user_profiles_on_auth_user_created",
+      "label": "on_auth_user_created",
+      "file_type": "code",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_fix_attendance_codes",
+      "label": "fix_attendance_codes.sql",
+      "file_type": "code",
+      "source_file": "supabase/fix_attendance_codes.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_fix_historical_stats_rls",
+      "label": "fix_historical_stats_rls.sql",
+      "file_type": "code",
+      "source_file": "supabase/fix_historical_stats_rls.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_fix_players",
+      "label": "fix_players.sql",
+      "file_type": "code",
+      "source_file": "supabase/fix_players.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_fix_private_stats",
+      "label": "fix_private_stats.sql",
+      "file_type": "code",
+      "source_file": "supabase/fix_private_stats.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_format_player_names",
+      "label": "format_player_names.sql",
+      "file_type": "code",
+      "source_file": "supabase/format_player_names.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes",
+      "label": "indexes.sql",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_matches_season_id",
+      "label": "idx_matches_season_id",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_aanwezigheid_match_id",
+      "label": "idx_aanwezigheid_match_id",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L11",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_doelpunten_match_id",
+      "label": "idx_doelpunten_match_id",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_assists_match_id",
+      "label": "idx_assists_match_id",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_kaarten_match_id",
+      "label": "idx_kaarten_match_id",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_motm_match_id",
+      "label": "idx_motm_match_id",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_aanwezigheid_player",
+      "label": "idx_aanwezigheid_player",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_doelpunten_player",
+      "label": "idx_doelpunten_player",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_assists_player",
+      "label": "idx_assists_player",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_kaarten_player",
+      "label": "idx_kaarten_player",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_motm_player",
+      "label": "idx_motm_player",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L22",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_indexes_idx_standings_season_id",
+      "label": "idx_standings_season_id",
+      "file_type": "code",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema",
+      "label": "schema.sql",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_seasons",
+      "label": "seasons",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_players",
+      "label": "players",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_admins",
+      "label": "admins",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L28",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_matches",
+      "label": "matches",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_aanwezigheid",
+      "label": "aanwezigheid",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L48",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_doelpunten",
+      "label": "doelpunten",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L57",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_assists",
+      "label": "assists",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L67",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_kaarten",
+      "label": "kaarten",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L76",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_motm",
+      "label": "motm",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L86",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_standings",
+      "label": "standings",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L94",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_season_player_stats",
+      "label": "season_player_stats",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L111",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_schema_public_is_admin",
+      "label": "public.is_admin()",
+      "file_type": "code",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L175",
+      "_origin": "ast"
+    },
+    {
+      "id": "auth",
+      "label": "auth",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_seed_data",
+      "label": "seed_data.sql",
+      "file_type": "code",
+      "source_file": "supabase/seed_data.sql",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "supabase_stats_2025_2026",
+      "label": "stats_2025_2026.sql",
+      "file_type": "code",
+      "source_file": "supabase/stats_2025_2026.sql",
+      "source_location": null,
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_on",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_on_push",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_on_push",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_push_branches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_on",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_on_pull_request",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_on_pull_request",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_pull_request_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_on_pull_request",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_pull_request_branches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_build_and_deploy_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_build_and_deploy_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_if",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_build_and_deploy_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_runs_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_build_and_deploy_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_build_and_deploy_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_uses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_submodules",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_uses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_build_and_deploy_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_azure_static_web_apps_api_token",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_repo_token",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_action",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_app_location",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_api_location",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_output_location",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_close_pull_request_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_close_pull_request_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_if",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_close_pull_request_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_runs_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_close_pull_request_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L38",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_jobs_close_pull_request_job",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_steps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_uses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_close_pull_request_job_steps",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_azure_static_web_apps_api_token",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_azure_static_web_apps_red_grass_024004303_steps_with",
+      "target": "github_workflows_azure_static_web_apps_red_grass_024004303_with_action",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/azure-static-web-apps-red-grass-024004303.yml",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive",
+      "target": "github_workflows_keep_supabase_alive_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive",
+      "target": "github_workflows_keep_supabase_alive_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_on",
+      "target": "github_workflows_keep_supabase_alive_on_schedule",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_on_schedule",
+      "target": "github_workflows_keep_supabase_alive_schedule_cron",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_on",
+      "target": "github_workflows_keep_supabase_alive_on_workflow_dispatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive",
+      "target": "github_workflows_keep_supabase_alive_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_jobs",
+      "target": "github_workflows_keep_supabase_alive_jobs_ping",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_jobs_ping",
+      "target": "github_workflows_keep_supabase_alive_ping_runs_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_jobs_ping",
+      "target": "github_workflows_keep_supabase_alive_ping_steps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_ping_steps",
+      "target": "github_workflows_keep_supabase_alive_steps_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_keep_supabase_alive_ping_steps",
+      "target": "github_workflows_keep_supabase_alive_steps_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/keep-supabase-alive.yml",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv",
+      "target": "github_workflows_sync_kavvv_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv",
+      "target": "github_workflows_sync_kavvv_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_on",
+      "target": "github_workflows_sync_kavvv_on_schedule",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_on_schedule",
+      "target": "github_workflows_sync_kavvv_schedule_cron",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_on",
+      "target": "github_workflows_sync_kavvv_on_workflow_dispatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv",
+      "target": "github_workflows_sync_kavvv_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_jobs",
+      "target": "github_workflows_sync_kavvv_jobs_sync",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_jobs_sync",
+      "target": "github_workflows_sync_kavvv_sync_runs_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_jobs_sync",
+      "target": "github_workflows_sync_kavvv_sync_steps",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_uses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_uses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_with",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_steps_with",
+      "target": "github_workflows_sync_kavvv_with_python_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_env",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_steps_env",
+      "target": "github_workflows_sync_kavvv_env_supabase_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_steps_env",
+      "target": "github_workflows_sync_kavvv_env_supabase_service_role_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "github_workflows_sync_kavvv_sync_steps",
+      "target": "github_workflows_sync_kavvv_steps_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/workflows/sync-kavvv.yml",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script",
+      "target": "uvicorn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script",
+      "target": "fastapi_responses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script",
+      "target": "fastapi_staticfiles",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script",
+      "target": "fastapi_templating",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script_get_basic_form",
+      "target": "get",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "decorator",
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script",
+      "target": "fastapi_python_script_get_basic_form",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script_get_basic_form",
+      "target": "request",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script_post_basic_form",
+      "target": "post",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "decorator",
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script",
+      "target": "fastapi_python_script_post_basic_form",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "fastapi_python_script_post_basic_form",
+      "target": "request",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "fastapi_python_script.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_seasons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_players",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_users",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_adminids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_showsection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadseasons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L49",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_renderseasonsadmin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_openseasonmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L78",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_editseason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_saveseason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L93",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_deleteseason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L112",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadplayers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L121",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_renderplayersadmin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L126",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_updateplayerseason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L168",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_toggleplayeractive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L177",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_openplayermodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L184",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_editplayer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L194",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_formatnaam",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L206",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_saveplayer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L211",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_deleteplayer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L233",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadmatchesadmin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L242",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_openmatchmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L273",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_editmatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L286",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_savematch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L301",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_deletematch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L323",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_syncseasonselects",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L331",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_statsmatches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L341",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_updateadminstatstotals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L343",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadmatchesforstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L393",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadmatchstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L406",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_setaanw",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L496",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_savestatfield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L514",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_savekaart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L528",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_savemotm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L537",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_parseintornull",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L547",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadusers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L553",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_renderusersadmin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L565",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_toggleadmin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L613",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_signout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L628",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_showtoast",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L633",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadseasons",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_loadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin",
+      "target": "js_admin_showsection",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_showsection",
+      "target": "js_admin_loadmatchesadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_showsection",
+      "target": "js_admin_renderplayersadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_showsection",
+      "target": "js_admin_renderseasonsadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_showsection",
+      "target": "js_admin_syncseasonselects",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_showsection",
+      "target": "js_admin_loadusers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_saveseason",
+      "target": "js_admin_loadseasons",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_saveseason",
+      "target": "js_admin_renderseasonsadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L108",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_saveseason",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L109",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deleteseason",
+      "target": "js_admin_loadseasons",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L115",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deleteseason",
+      "target": "js_admin_renderseasonsadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L116",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deleteseason",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L117",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_updateplayerseason",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L174",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_toggleplayeractive",
+      "target": "js_admin_loadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L179",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_toggleplayeractive",
+      "target": "js_admin_renderplayersadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L180",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_toggleplayeractive",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_saveplayer",
+      "target": "js_admin_formatnaam",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L213",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_saveplayer",
+      "target": "js_admin_loadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L228",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_saveplayer",
+      "target": "js_admin_renderplayersadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L229",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_saveplayer",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L230",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deleteplayer",
+      "target": "js_admin_loadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L236",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deleteplayer",
+      "target": "js_admin_renderplayersadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L237",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deleteplayer",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L238",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_savematch",
+      "target": "js_admin_parseintornull",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L308",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_savematch",
+      "target": "js_admin_loadmatchesadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L319",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_savematch",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L320",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deletematch",
+      "target": "js_admin_loadmatchesadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L326",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_deletematch",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L327",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_syncseasonselects",
+      "target": "js_admin_loadmatchesforstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L335",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_loadmatchesforstats",
+      "target": "js_admin_loadmatchstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L402",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_loadmatchstats",
+      "target": "js_admin_updateadminstatstotals",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L492",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_setaanw",
+      "target": "js_admin_updateadminstatstotals",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L506",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_savemotm",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L543",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_loadusers",
+      "target": "js_admin_renderusersadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L562",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_toggleadmin",
+      "target": "js_admin_showtoast",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L616",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_admin_toggleadmin",
+      "target": "js_admin_renderusersadmin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/admin.js",
+      "source_location": "L625",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_allseasons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_statsdata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_checkauthstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_signout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadseasons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L78",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_renderseasonbuttons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L98",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_selectseason_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L113",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_selectallseasons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L118",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_selectseason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L142",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L165",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadallstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L251",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_renderstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L305",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_exportstats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L346",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadmatches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L400",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guopenmatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L464",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadstandings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L481",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guplayers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L509",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guattendance",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L510",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gugoals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L511",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guassists",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L512",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gugeel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L513",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gurood",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L514",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gumotm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L515",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guloadplayers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L519",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guopen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L535",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guloadmatchdata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L571",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guresetstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L609",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gusetfriendly",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L613",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gusetthuis",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L619",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gu_statuses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L635",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gurendertable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L643",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guupdatetotals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L722",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gutoggleaanw",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L773",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gutogglemotm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L779",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_refreshhistoricalstatsforseason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L786",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gusaveall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L839",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_gushowmsg",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L924",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_last5_status_meta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L934",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_last5_played_statuses",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L939",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadlast5",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L941",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_renderlast5",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1036",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_exportlast5",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1092",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_setlast5sort",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1141",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_invalidatelast5cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1150",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_showspinner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1153",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_showdberror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1157",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_showerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1165",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_plallplayers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1174",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_plopen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1176",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_plload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1180",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_plrender",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1195",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_pltoggle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1222",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_checkauthstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_showspinner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadseasons",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_loadlast5",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_guopen",
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "js/stats.js",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_plopen",
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "js/stats.js",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_checkauthstate",
+      "target": "js_stats_guloadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_loadseasons",
+      "target": "js_stats_showdberror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_loadseasons",
+      "target": "js_stats_renderseasonbuttons",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L92",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_loadseasons",
+      "target": "js_stats_selectseason",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L95",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_selectseason_id",
+      "target": "js_stats_selectseason",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L115",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_selectallseasons",
+      "target": "js_stats_showspinner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L137",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_selectallseasons",
+      "target": "js_stats_loadallstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L138",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_selectseason",
+      "target": "js_stats_showspinner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L155",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_selectseason",
+      "target": "js_stats_loadstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L157",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_selectseason",
+      "target": "js_stats_loadmatches",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L158",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_selectseason",
+      "target": "js_stats_loadstandings",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L159",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_loadstats",
+      "target": "js_stats_showerror",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L171",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_loadstats",
+      "target": "js_stats_renderstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L176",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_loadallstats",
+      "target": "js_stats_renderstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L302",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats",
+      "target": "js_stats_renderstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L393",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guopenmatch",
+      "target": "js_stats_guloadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L467",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guopen",
+      "target": "js_stats_guresetstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L537",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guopen",
+      "target": "js_stats_guloadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L538",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guopen",
+      "target": "js_stats_gurendertable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L548",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guopen",
+      "target": "js_stats_guloadmatchdata",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L568",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guloadmatchdata",
+      "target": "js_stats_guresetstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L572",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guloadmatchdata",
+      "target": "js_stats_gusetthuis",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L579",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guloadmatchdata",
+      "target": "js_stats_gusetfriendly",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L580",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_guloadmatchdata",
+      "target": "js_stats_gurendertable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L606",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gusetthuis",
+      "target": "js_stats_guupdatetotals",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L631",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gurendertable",
+      "target": "js_stats_guupdatetotals",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L717",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gutoggleaanw",
+      "target": "js_stats_gurendertable",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L776",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gutogglemotm",
+      "target": "js_stats_guupdatetotals",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L782",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gusaveall",
+      "target": "js_stats_gushowmsg",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L840",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gusaveall",
+      "target": "js_stats_invalidatelast5cache",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L911",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gusaveall",
+      "target": "js_stats_refreshhistoricalstatsforseason",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L913",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gusaveall",
+      "target": "js_stats_loadstats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L914",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_gusaveall",
+      "target": "js_stats_loadmatches",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L914",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_loadlast5",
+      "target": "js_stats_renderlast5",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1033",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_setlast5sort",
+      "target": "js_stats_renderlast5",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1146",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_invalidatelast5cache",
+      "target": "js_stats_loadlast5",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1150",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_plopen",
+      "target": "js_stats_plload",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1177",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_plload",
+      "target": "js_stats_plrender",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1192",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_pltoggle",
+      "target": "js_stats_plrender",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1231",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_stats_pltoggle",
+      "target": "js_stats_guloadplayers",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "js/stats.js",
+      "source_location": "L1234",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_supabase_config",
+      "target": "js_supabase_config_supabaseclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/supabase-config.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "js_supabase_config_rationale_6",
+      "target": "js_supabase_config",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "js/supabase-config.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "re",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "openpyxl",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "dotenv",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_format_naam",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_get_or_create_player",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_get_or_create_season",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_parse_date",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_parse_score",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_import_season_sheet",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L177",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_import_goals_sheet",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L295",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_import_assists_sheet",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L362",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_import_cards_sheet",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L410",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_import_motm_sheet",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L458",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database",
+      "target": "scripts_seed_database_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L506",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_get_or_create_player",
+      "target": "scripts_seed_database_format_naam",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_season_sheet",
+      "target": "scripts_seed_database_get_or_create_season",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_season_sheet",
+      "target": "scripts_seed_database_parse_date",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L220",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_season_sheet",
+      "target": "scripts_seed_database_parse_score",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L231",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_season_sheet",
+      "target": "scripts_seed_database_get_or_create_player",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L266",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_goals_sheet",
+      "target": "scripts_seed_database_get_or_create_season",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L300",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_goals_sheet",
+      "target": "scripts_seed_database_parse_date",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L311",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_goals_sheet",
+      "target": "scripts_seed_database_get_or_create_player",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L340",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_assists_sheet",
+      "target": "scripts_seed_database_get_or_create_season",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L363",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_assists_sheet",
+      "target": "scripts_seed_database_parse_date",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L373",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_assists_sheet",
+      "target": "scripts_seed_database_get_or_create_player",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L390",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_cards_sheet",
+      "target": "scripts_seed_database_get_or_create_season",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L411",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_cards_sheet",
+      "target": "scripts_seed_database_parse_date",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L421",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_cards_sheet",
+      "target": "scripts_seed_database_get_or_create_player",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L438",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_motm_sheet",
+      "target": "scripts_seed_database_get_or_create_season",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L459",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_motm_sheet",
+      "target": "scripts_seed_database_parse_date",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L469",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_import_motm_sheet",
+      "target": "scripts_seed_database_get_or_create_player",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L486",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_main",
+      "target": "scripts_seed_database_import_season_sheet",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L529",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_main",
+      "target": "scripts_seed_database_import_goals_sheet",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L536",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_main",
+      "target": "scripts_seed_database_import_assists_sheet",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L542",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_main",
+      "target": "scripts_seed_database_import_cards_sheet",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L548",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_main",
+      "target": "scripts_seed_database_import_motm_sheet",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L554",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_rationale_1",
+      "target": "scripts_seed_database",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_rationale_80",
+      "target": "scripts_seed_database_format_naam",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_rationale_117",
+      "target": "scripts_seed_database_parse_date",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_rationale_153",
+      "target": "scripts_seed_database_parse_score",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_rationale_178",
+      "target": "scripts_seed_database_import_season_sheet",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L178",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_rationale_296",
+      "target": "scripts_seed_database_import_goals_sheet",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L296",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "re",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "requests",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "bs4",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "scripts_sync_kavvv_get_client",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_get_client",
+      "target": "client",
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "scripts_sync_kavvv_get_current_season",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_get_current_season",
+      "target": "client",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "scripts_sync_kavvv_parse_score",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "scripts_sync_kavvv_scrape_standings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_scrape_standings",
+      "target": "client",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "scripts_sync_kavvv_scrape_results",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_scrape_results",
+      "target": "client",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv",
+      "target": "dotenv",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L215",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_rationale_1",
+      "target": "scripts_sync_kavvv",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_rationale_47",
+      "target": "scripts_sync_kavvv_parse_score",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_historical_season_stats",
+      "target": "supabase_add_historical_season_stats_historical_season_stats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_historical_season_stats.sql",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_historical_season_stats_historical_season_stats",
+      "target": "supabase_schema_players",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_historical_season_stats.sql",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_historical_season_stats_historical_season_stats",
+      "target": "supabase_schema_seasons",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_historical_season_stats.sql",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status",
+      "target": "supabase_add_keeper_status_season_player_stats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status_season_player_stats",
+      "target": "supabase_schema_players",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status_season_player_stats",
+      "target": "supabase_schema_matches",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status_season_player_stats",
+      "target": "supabase_schema_aanwezigheid",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status_season_player_stats",
+      "target": "supabase_schema_doelpunten",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status_season_player_stats",
+      "target": "supabase_schema_assists",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status_season_player_stats",
+      "target": "supabase_schema_kaarten",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_keeper_status_season_player_stats",
+      "target": "supabase_schema_motm",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_keeper_status.sql",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_user_profiles",
+      "target": "supabase_add_user_profiles_profiles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_user_profiles_profiles",
+      "target": "supabase_add_user_profiles_sql_auth_users",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_user_profiles",
+      "target": "supabase_add_user_profiles_handle_new_user",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_user_profiles_handle_new_user",
+      "target": "supabase_add_user_profiles_profiles",
+      "relation": "writes_to",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_user_profiles",
+      "target": "supabase_add_user_profiles_on_auth_user_created",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_user_profiles_on_auth_user_created",
+      "target": "supabase_add_user_profiles_sql_auth_users",
+      "relation": "triggers",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_add_user_profiles_on_auth_user_created",
+      "target": "supabase_add_user_profiles_handle_new_user",
+      "relation": "executes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/add_user_profiles.sql",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_matches_season_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_matches_season_id",
+      "target": "supabase_schema_matches",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_aanwezigheid_match_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_aanwezigheid_match_id",
+      "target": "supabase_schema_aanwezigheid",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_doelpunten_match_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_doelpunten_match_id",
+      "target": "supabase_schema_doelpunten",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_assists_match_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_assists_match_id",
+      "target": "supabase_schema_assists",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_kaarten_match_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_kaarten_match_id",
+      "target": "supabase_schema_kaarten",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_motm_match_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_motm_match_id",
+      "target": "supabase_schema_motm",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_aanwezigheid_player",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_aanwezigheid_player",
+      "target": "supabase_schema_aanwezigheid",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_doelpunten_player",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_doelpunten_player",
+      "target": "supabase_schema_doelpunten",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_assists_player",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_assists_player",
+      "target": "supabase_schema_assists",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_kaarten_player",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_kaarten_player",
+      "target": "supabase_schema_kaarten",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_motm_player",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_motm_player",
+      "target": "supabase_schema_motm",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes",
+      "target": "supabase_indexes_idx_standings_season_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_indexes_idx_standings_season_id",
+      "target": "supabase_schema_standings",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/indexes.sql",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_seasons",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_players",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_players",
+      "target": "supabase_add_user_profiles_sql_auth_users",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_admins",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_admins",
+      "target": "supabase_add_user_profiles_sql_auth_users",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_matches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_matches",
+      "target": "supabase_schema_seasons",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_aanwezigheid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_aanwezigheid",
+      "target": "supabase_schema_matches",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_aanwezigheid",
+      "target": "supabase_schema_players",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_doelpunten",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_doelpunten",
+      "target": "supabase_schema_matches",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_doelpunten",
+      "target": "supabase_schema_players",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_assists",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L67",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_assists",
+      "target": "supabase_schema_matches",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L67",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_assists",
+      "target": "supabase_schema_players",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L67",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_kaarten",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_kaarten",
+      "target": "supabase_schema_matches",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_kaarten",
+      "target": "supabase_schema_players",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_motm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_motm",
+      "target": "supabase_schema_matches",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_motm",
+      "target": "supabase_schema_players",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_standings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L94",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_standings",
+      "target": "supabase_schema_seasons",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L94",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_season_player_stats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L111",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_season_player_stats",
+      "target": "supabase_schema_players",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L127",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_season_player_stats",
+      "target": "supabase_schema_matches",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L129",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_season_player_stats",
+      "target": "supabase_schema_aanwezigheid",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L130",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_season_player_stats",
+      "target": "supabase_schema_doelpunten",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L131",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_season_player_stats",
+      "target": "supabase_schema_assists",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L132",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_season_player_stats",
+      "target": "supabase_schema_kaarten",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L133",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_season_player_stats",
+      "target": "supabase_schema_motm",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L134",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema",
+      "target": "supabase_schema_public_is_admin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L175",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_public_is_admin",
+      "target": "supabase_schema_admins",
+      "relation": "reads_from",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_players",
+      "target": "auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "supabase_schema_admins",
+      "target": "auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "supabase/schema.sql",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_parse_score",
+      "target": "re",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L163",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_seed_database_main",
+      "target": "openpyxl",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/seed_database.py",
+      "source_location": "L508",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_get_client",
+      "target": "sys",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_parse_score",
+      "target": "re",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_scrape_standings",
+      "target": "requests",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_scrape_results",
+      "target": "requests",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_sync_kavvv_scrape_results",
+      "target": "re",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/sync_kavvv.py",
+      "source_location": "L146",
+      "weight": 1.0,
+      "_origin": "ast"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "failed_sources": [],
+  "skipped_sources": [],
+  "extracted_sources": [
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\.github\\workflows\\azure-static-web-apps-red-grass-024004303.yml",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\.github\\workflows\\keep-supabase-alive.yml",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\.github\\workflows\\sync-kavvv.yml",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\fastapi_python_script.py",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\js\\admin.js",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\js\\stats.js",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\js\\supabase-config.js",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\scripts\\seed_database.py",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\scripts\\sync_kavvv.py",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_2026_2027_matches.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_admin.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_attendance_to_historical_stats.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_friendly_matches.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_historical_season_stats.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_keeper_status.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_keeper_to_aanwezigheid.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_multiple_motm.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_player_seasons.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_uitslag_field.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\add_user_profiles.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\fix_attendance_codes.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\fix_historical_stats_rls.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\fix_players.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\fix_private_stats.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\format_player_names.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\indexes.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\schema.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\seed_data.sql",
+    "C:\\Users\\robbe\\OneDrive\\Dodeka Sport\\Website\\Github clone\\Dodeka\\supabase\\stats_2025_2026.sql"
+  ]
+}

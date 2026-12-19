@@ -1,0 +1,16 @@
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\HallOfFame.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\README.md
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\SETUP.md
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\admin.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\ads.txt
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\bestuur.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\card-nieuw-platform.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\contact.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\historie.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\index.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\login.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\nieuws.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\spelers.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\sponsors.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\statistieken.html
+C:\Users\robbe\OneDrive\Dodeka Sport\Website\Github clone\Dodeka\tickets.html

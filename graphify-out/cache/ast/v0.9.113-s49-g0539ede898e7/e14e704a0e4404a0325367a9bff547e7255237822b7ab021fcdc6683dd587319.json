@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_supabase_add_multiple_motm_sql", "label": "add_multiple_motm.sql", "file_type": "code", "source_file": "supabase/add_multiple_motm.sql", "source_location": null}, {"id": "motm", "label": "motm", "file_type": "code", "source_file": "", "source_location": "", "origin_file": "$graphify-root$/supabase/add_multiple_motm.sql"}], "edges": []}
