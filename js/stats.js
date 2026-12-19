@@ -658,6 +658,16 @@ function guRenderTable() {
   const wisselByPlayer = {};
   (statsData || []).forEach(s => { wisselByPlayer[s.player_id] = s; });
 
+  // Aangemelde spelers bovenaan, oplopend op wissel % (zonder % achteraan);
+  // de rest blijft alfabetisch eronder.
+  const wKey = id => wisselByPlayer[id]?.wissel_pct ?? Infinity;
+  const rowPlayers = [...guPlayers].sort((a, b) => {
+    const aa = guAangemeld.has(a.id), ab = guAangemeld.has(b.id);
+    if (aa !== ab) return aa ? -1 : 1;
+    if (aa && wKey(a.id) !== wKey(b.id)) return wKey(a.id) - wKey(b.id);
+    return a.naam.localeCompare(b.naam);
+  });
+
   div.innerHTML = `
     <div id="gu-summary"
          style="position:sticky;top:-1rem;z-index:20;background:#fff;margin:0 -1rem .5rem;padding:.5rem 1rem;
@@ -680,7 +690,7 @@ function guRenderTable() {
           </tr>
         </thead>
         <tbody>
-          ${guPlayers.map(p => {
+          ${rowPlayers.map(p => {
             const s = guAttendance[p.id] || null;
             const canPlay = ['volledig','gewisseld','keeper','aanwezig'].includes(s);
             const dis = canPlay ? '' : 'disabled';
