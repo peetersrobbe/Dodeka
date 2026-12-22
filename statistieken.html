@@ -23,41 +23,16 @@
   <link rel="icon" href="Afbeeldingen/web/logo.png" type="image/png">
 
   <style>
-    .stat-badge          { font-size: .8rem; padding: .25em .55em; }
-    /* Sticky header for player stats table */
-    .stats-scroll        { max-height: calc(100vh - 240px); overflow-y: auto; overflow-x: auto; }
-    #stats-table thead th { position: sticky; top: 0; z-index: 10; }
-    .login-indicator     { font-size: .85rem; }
-    #spinner             { display: none; }
-    .sortable            { cursor: pointer; user-select: none; }
-    .sortable:hover      { background-color: #8a0828 !important; }
-    .sort-icon           { font-size: .7rem; }
-    /* Fullscreen modal must sit above the fixed navbar */
-    #gameModal           { z-index: 10001; }
+    #spinner { display: none; }
+    .stat-badge { font-size: .8rem; padding: .25em .55em; }
+    .sortable { cursor: pointer; user-select: none; }
+    .sort-icon { font-size: .7rem; }
+    /* Fullscreen admin modal must sit above everything */
+    #gameModal { z-index: 10001; }
     #gameModal ~ .modal-backdrop { z-index: 10000; }
-    /* ── Last-5-games view ── */
-    #last5-container     { max-height: calc(100vh - 240px); overflow-y: auto; }
-    .last5-row           { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .75rem;
-                           padding:.55rem .25rem; border-bottom:1px solid rgba(255,255,255,.08); }
-    .last5-row:last-child{ border-bottom:none; }
-    .last5-name          { flex:0 0 170px; font-weight:600; font-size:.92rem;
-                           white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-    .last5-pct           { flex:0 0 64px; text-align:right; font-variant-numeric:tabular-nums;
-                           font-size:.85rem; font-weight:600; white-space:nowrap; }
-    .last5-pct.muted     { color:#9C8A92; font-weight:400; }
-    .last5-games         { display:flex; gap:.15rem; flex-wrap:wrap; font-size:1.1rem; line-height:1; }
-    .last5-empty         { color:#9C8A92; font-size:.82rem; font-style:italic; }
-    /* On narrow screens: name gets its own full-width line, pct + emojis drop below */
-    @media (max-width: 575.98px) {
-      .last5-row        { gap:.25rem .6rem; padding:.5rem .15rem; }
-      .last5-name       { flex:1 1 100%; font-size:.9rem;
-                          white-space:normal; overflow:visible; text-overflow:clip; }
-      .last5-pct        { flex:0 0 auto; text-align:left; font-size:.82rem; }
-      .last5-games      { font-size:1.05rem; }
-    }
   </style>
 </head>
-<body class="olympus app">
+<body class="olympus app is-light">
 
 <!-- ── Auth gate: hides page until login is confirmed ── -->
 <div id="auth-gate" style="
@@ -74,8 +49,10 @@
     <img src="Afbeeldingen/web/logo.png" alt="" width="52" height="44">
     <span>DODEKA</span>
   </a>
+  <a href="index.html" class="nav-home">Home</a>
   <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
   <nav id="site-nav" class="site-nav" aria-label="Hoofdmenu">
+    <a href="index.html">Home</a>
     <a href="historie.html">Historie</a>
     <a href="spelers.html">Spelers</a>
     <a href="statistieken.html" aria-current="page">Statistieken</a>
@@ -84,151 +61,102 @@
     <a href="HallOfFame.html">Hall of Fame</a>
     <a href="nieuws.html">Nieuws</a>
     <a href="contact.html">Contact</a>
-    <span id="nav-auth" style="display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0"></span>
+    <span id="nav-auth" class="nav-auth"></span>
   </nav>
 </header>
 
-<main id="main" class="app-main">
+<!-- ── Intro + seizoenkeuze + seizoensoverzicht ── -->
+<section class="stats-intro">
+  <div class="stats-intro__ghost" aria-hidden="true">ΔΩΔΕΚΑ</div>
+  <div class="stats-intro__inner">
+    <p class="eyebrow">Enkel voor leden</p>
+    <h1 class="stats-title">Statistieken<em>.</em></h1>
+    <p class="stats-lead">Dodeka Sport – Tweede Afdeling B</p>
 
-  <!-- ── Page header ── -->
-  <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
-    <div>
-      <p class="eyebrow">Enkel voor leden</p>
-      <h1 class="h2" style="font-size:clamp(44px,6vw,84px)">Statistieken.</h1>
-      <p class="text-muted mb-0 mt-2" style="font-size:17px">Dodeka Sport – Tweede Afdeling B</p>
-    </div>
-    <div id="spinner" class="text-muted">
-      <span class="spinner-border spinner-border-sm me-1"></span> Laden…
-    </div>
-  </div>
-
-  <!-- ── Season selector ── -->
-  <div class="pb-4 mb-4" style="border-bottom:1px solid rgba(255,255,255,.16)">
-    <div id="season-buttons" class="d-flex flex-wrap gap-2"></div>
-    <div id="db-error-msg" class="alert alert-warning mt-2 d-none">
+    <div id="season-buttons" class="season-pills" role="group" aria-label="Kies seizoen"></div>
+    <div id="db-error-msg" class="alert alert-warning mt-3 d-none">
       <strong>Geen data gevonden.</strong>
       Heb je al <code>seed_data.sql</code> uitgevoerd in Supabase? Ga naar
       <strong>SQL Editor → New query</strong>, plak de inhoud van
       <code>supabase/seed_data.sql</code> en klik <strong>Run</strong>.
     </div>
-  </div>
 
-  <div class="row g-4">
-
-    <!-- LEFT: matches + stats -->
-    <div class="col-lg-8">
-
-      <!-- Match results (klik op een wedstrijd voor de details) -->
-      <div class="stat-card">
-        <h2 class="section-title">Wedstrijden</h2>
-        <p class="text-muted small mb-3">Klik op een wedstrijd om te zien wie er scoorde, wie de assist gaf en wie een kaart kreeg.</p>
-        <div class="table-responsive">
-          <table class="table table-hover align-middle mb-0">
-            <thead>
-              <tr>
-                <th>Datum</th>
-                <th>Tegenstander</th>
-                <th class="text-center">Score</th>
-                <th class="text-center">T/U</th>
-                <th class="text-center">Uitslag</th>
-                <th id="matches-actions-th" class="text-center d-none"></th>
-              </tr>
-            </thead>
-            <tbody id="matches-tbody">
-              <tr><td colspan="5" class="text-center text-muted py-4">Laden…</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- Last 5 games per player -->
-      <div class="stat-card">
-        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
-          <h2 class="section-title mb-0">
-            Laatste 5 wedstrijden
-          </h2>
-          <button id="export-last5-btn" class="btn btn-sm btn-outline-secondary" onclick="exportLast5()" title="Exporteer naar Excel">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-download me-1" viewBox="0 0 16 16" aria-hidden="true">
-              <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
-              <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
-            </svg>
-            Excel
-          </button>
-        </div>
-        <p class="text-muted small mb-2">🔄% voor <span id="last5-season-label">huidig seizoen</span> · alle seizoenen voor de iconen</p>
-        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
-          <div class="small text-muted">
-            <span title="Volledige wedstrijd">✅ volledig</span> ·
-            <span title="Gewisseld">🔄 gewisseld</span> ·
-            <span title="Keeper">🧤 keeper</span>. Meest recente links.
-          </div>
-          <div class="btn-group btn-group-sm" role="group" aria-label="Sorteren">
-            <button type="button" class="btn btn-outline-secondary active" data-last5-sort="name"
-                    onclick="setLast5Sort('name')">Naam A–Z</button>
-            <button type="button" class="btn btn-outline-secondary" data-last5-sort="pct_desc"
-                    onclick="setLast5Sort('pct_desc')">🔄% hoog → laag</button>
-            <button type="button" class="btn btn-outline-secondary" data-last5-sort="pct_asc"
-                    onclick="setLast5Sort('pct_asc')">🔄% laag → hoog</button>
-          </div>
-        </div>
-        <div id="last5-container">
-          <div id="last5-list">
-            <p class="text-muted small mb-0">Laden…</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Player stats table -->
-      <div class="stat-card">
-        <div class="d-flex justify-content-between align-items-center mb-2">
-          <h2 class="section-title mb-0">Spelersstatistieken</h2>
-          <button id="export-btn" class="btn btn-sm btn-outline-secondary" onclick="exportStats()" title="Exporteer naar Excel">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-download me-1" viewBox="0 0 16 16" aria-hidden="true">
-              <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
-              <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
-            </svg>
-            Excel
-          </button>
-        </div>
-        <div class="stats-scroll">
-          <table class="table table-hover align-middle mb-0" id="stats-table">
-            <thead>
-              <tr>
-                <th class="sortable" data-col="naam">Naam <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="aanwezig" title="Aanwezigheid">✓ <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="wissel_pct" title="% gewisseld van gespeelde wedstrijden">🔄% <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="doelpunten" title="Doelpunten">⚽ <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="assists"    title="Assists">🅰 <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="gele_kaarten" title="Gele kaarten">🟡 <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="rode_kaarten" title="Rode kaarten">🔴 <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="motm"       title="Man of the Match">⭐ <span class="sort-icon">↕</span></th>
-                <th class="sortable text-center" data-col="keeper"     title="Wedstrijden als keeper">🧤 <span class="sort-icon">↕</span></th>
-              </tr>
-            </thead>
-            <tbody id="stats-tbody">
-              <tr><td colspan="9" class="text-center text-muted py-4">Seizoen laden…</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
+    <div id="season-summary" class="season-sum" aria-live="polite"></div>
+    <div id="spinner" class="text-muted mt-3">
+      <span class="spinner-border spinner-border-sm me-1"></span> Laden…
     </div>
+  </div>
+</section>
 
-    <!-- RIGHT: standings -->
-    <div class="col-lg-4">
-      <div class="stat-card">
-        <h2 class="section-title">Klassement – 2e Afdeling B</h2>
-        <div id="standings-container">
-          <p class="text-muted small">Laden…</p>
-        </div>
-        <p class="text-muted mt-3 mb-0" style="font-size:.75rem;">
-          Bron: <a href="https://klassement.vriendenclubsantwerpen.be" target="_blank" rel="noopener">vriendenclubsantwerpen.be</a>
-          <br>Automatisch bijgewerkt via GitHub Actions.
-        </p>
+<main id="main" class="stats-main">
+
+  <!-- ── I. Laatste 5 wedstrijden per speler ── -->
+  <section id="sec-last5" class="stats-block" aria-labelledby="h-last5">
+    <div class="stats-block__head">
+      <div>
+        <p class="stats-block__num">I</p>
+        <h2 class="stats-block__title" id="h-last5">Laatste 5 wedstrijden</h2>
+        <p class="stats-block__hint">🔄% voor <span id="last5-season-label">huidig seizoen</span> · alle seizoenen voor de iconen ·
+          <span title="Volledige wedstrijd">✅ volledig</span> · <span title="Gewisseld">🔄 gewisseld</span> · <span title="Keeper">🧤 keeper</span>. Meest recente links.</p>
+      </div>
+      <button id="export-last5-btn" type="button" class="stats-export" onclick="exportLast5()" title="Exporteer naar Excel"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg> Excel</button>
+    </div>
+    <div class="stats-sort" role="group" aria-label="Sorteren">
+      <button type="button" class="btn btn-outline-secondary active" data-last5-sort="name" onclick="setLast5Sort('name')">Naam A–Z</button>
+      <button type="button" class="btn btn-outline-secondary" data-last5-sort="pct_desc" onclick="setLast5Sort('pct_desc')">🔄% hoog → laag</button>
+      <button type="button" class="btn btn-outline-secondary" data-last5-sort="pct_asc" onclick="setLast5Sort('pct_asc')">🔄% laag → hoog</button>
+    </div>
+    <div id="last5-container">
+      <div id="last5-list"><p class="text-muted small mb-0">Laden…</p></div>
+    </div>
+  </section>
+
+  <!-- ── II. Wedstrijdhistoriek ── -->
+  <section id="sec-matches" class="stats-block" aria-labelledby="h-matches">
+    <div class="stats-block__head">
+      <div>
+        <p class="stats-block__num">II</p>
+        <h2 class="stats-block__title" id="h-matches">Wedstrijden</h2>
+        <p class="stats-block__hint">Klik op een wedstrijd om te zien wie scoorde, wie de assist gaf en wie een kaart kreeg.</p>
       </div>
     </div>
+    <ol id="matches-list" class="matches">
+      <li class="match-empty">Laden…</li>
+    </ol>
+  </section>
 
-  </div>
+  <!-- ── III. Spelersstatistieken (per seizoen of alle seizoenen) ── -->
+  <section id="sec-players" class="stats-block" aria-labelledby="h-players">
+    <div class="stats-block__head">
+      <div>
+        <p class="stats-block__num">III</p>
+        <h2 class="stats-block__title" id="h-players">Spelersstatistieken</h2>
+        <p class="stats-block__hint">Volgt het gekozen seizoen, of alle seizoenen samen. Klik op een kolom om te sorteren.</p>
+      </div>
+      <button id="export-btn" type="button" class="stats-export" onclick="exportStats()" title="Exporteer naar Excel"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg> Excel</button>
+    </div>
+    <div class="stats-scroll">
+      <table class="table table-hover align-middle mb-0" id="stats-table">
+        <thead>
+          <tr>
+            <th class="sortable" data-col="naam">Naam <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="aanwezig" title="Aanwezigheid">✓ <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="wissel_pct" title="% gewisseld van gespeelde wedstrijden">🔄% <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="doelpunten" title="Doelpunten">⚽ <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="assists" title="Assists">🅰 <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="gele_kaarten" title="Gele kaarten">🟡 <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="rode_kaarten" title="Rode kaarten">🔴 <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="motm" title="Man of the Match">⭐ <span class="sort-icon">↕</span></th>
+            <th class="sortable text-center" data-col="keeper" title="Wedstrijden als keeper">🧤 <span class="sort-icon">↕</span></th>
+          </tr>
+        </thead>
+        <tbody id="stats-tbody">
+          <tr><td colspan="9" class="text-center text-muted py-4">Seizoen laden…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
 </main>
 
 <!-- ── Footer ── -->
@@ -237,21 +165,20 @@
 </footer>
 
 <!-- ── Floating admin buttons (admins only) ── -->
-<div id="admin-fab" style="display:none; position:fixed; bottom:28px; right:24px; z-index:1040;">
-  <div class="d-flex flex-column gap-2 align-items-end">
-    <button class="btn btn-warning shadow fw-bold px-4 py-2"
-            style="border-radius:50px; font-size:.95rem;"
-            data-bs-toggle="modal" data-bs-target="#gameModal">
-      ⚡ Na wedstrijd
-    </button>
-  </div>
+<div id="admin-fab" style="display:none;">
+  <button type="button" class="admin-fab__btn" data-bs-toggle="modal" data-bs-target="#gameModal">
+    <span aria-hidden="true">⚡</span> Na wedstrijd
+  </button>
 </div>
 
 <!-- ── Players management offcanvas (accessible via admin panel) ── -->
-<div class="offcanvas offcanvas-end" tabindex="-1" id="playersPanel"
+<div class="offcanvas offcanvas-end admin-sheet" tabindex="-1" id="playersPanel" aria-labelledby="playersPanelTitle"
      style="width:min(420px,100vw); display:flex; flex-direction:column;">
-  <div class="offcanvas-header" style="background:#495057; color:#fff; flex-shrink:0;">
-    <h5 class="offcanvas-title">👥 Spelers beheren</h5>
+  <div class="offcanvas-header admin-sheet__head">
+    <div>
+      <p class="admin-sheet__eyebrow">Beheer</p>
+      <h2 class="admin-sheet__title" id="playersPanelTitle">Spelers<em>.</em></h2>
+    </div>
     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
   </div>
   <div class="offcanvas-body p-3" style="overflow-y:auto; flex:1;">
@@ -263,17 +190,20 @@
 </div>
 
 <!-- ── Post-game full-page modal ── -->
-<div class="modal fade" tabindex="-1" id="gameModal">
+<div class="modal fade admin-sheet" tabindex="-1" id="gameModal" aria-labelledby="gameModalTitle">
   <div class="modal-dialog modal-fullscreen m-0">
     <div class="modal-content" style="display:flex; flex-direction:column; height:100%;">
 
-      <div class="modal-header py-2 px-3" style="background:#a00a30; color:#fff; flex-shrink:0;">
-        <h5 class="modal-title mb-0">⚡ Na de wedstrijd</h5>
+      <div class="modal-header admin-sheet__head">
+        <div>
+          <p class="admin-sheet__eyebrow">Beheer · enkel admins</p>
+          <h2 class="admin-sheet__title" id="gameModalTitle">Na de wedstrijd<em>.</em></h2>
+        </div>
         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
       </div>
 
       <!-- Scrollable body -->
-      <div class="modal-body p-3" style="overflow-y:auto; flex:1;">
+      <div class="modal-body admin-sheet__body" style="overflow-y:auto; flex:1;">
 
         <!-- Match + score -->
         <div class="mb-3">
@@ -311,18 +241,17 @@
           </div>
         </div>
 
-        <hr class="my-2">
+        <hr class="admin-sheet__rule">
 
         <!-- Combined attendance + stats table -->
-        <p class="fw-semibold mb-2">Aanwezigheid &amp; statistieken</p>
+        <p class="admin-sheet__section">Aanwezigheid &amp; statistieken</p>
         <div id="gu-table" class="mb-3"></div>
 
       </div>
 
       <!-- Sticky save footer -->
-      <div class="p-3 border-top bg-white" style="flex-shrink:0;">
-        <button class="btn w-100 fw-bold" style="background:#a00a30;color:#fff;"
-                onclick="guSaveAll()">
+      <div class="admin-sheet__foot">
+        <button type="button" class="admin-save" onclick="guSaveAll()">
           <span id="gu-spinner" class="spinner-border spinner-border-sm d-none me-2"></span>
           💾 Alles opslaan
         </button>
@@ -334,14 +263,14 @@
 </div>
 
 <!-- ── Scripts ── -->
-<!-- SheetJS for Excel export -->
-<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
         crossorigin="anonymous"></script>
 <!-- Supabase JS v2 -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="js/supabase-config.js"></script>
+<!-- SheetJS for Excel export -->
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="js/stats.js"></script>
 <script src="js/site.js"></script>
 </body>

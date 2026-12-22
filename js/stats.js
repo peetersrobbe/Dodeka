@@ -28,8 +28,8 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   showSpinner(true);
   await loadSeasons();
-  // Independent of the season selector: always show the last-5-games section
-  loadLast5();
+  // Independent of the season selector: show the last-5-games section (if the page has one)
+  if (document.getElementById('last5-list')) loadLast5();
   showSpinner(false);
 
   // Listen for modal open event
@@ -47,7 +47,7 @@ async function checkAuthState(user) {
   }
   const navAuth = document.getElementById('nav-auth');
   if (!user) {
-    navAuth.innerHTML = `<a href="login.html" class="btn btn-outline-light btn-sm">Inloggen</a>`;
+    navAuth.innerHTML = `<a href="login.html" class="nav-auth__btn">Inloggen</a>`;
     return;
   }
 
@@ -57,15 +57,15 @@ async function checkAuthState(user) {
   if (adminRow) {
     isAdmin = true;
     navAuth.innerHTML =
-      `<a href="admin.html" class="btn btn-warning btn-sm me-2">⚙ Beheer</a>
-       <button onclick="signOut()" class="btn btn-outline-light btn-sm">Uitloggen</button>`;
+      `<a href="admin.html" class="nav-auth__btn nav-auth__btn--accent">⚙ Beheer</a>
+       <button type="button" onclick="signOut()" class="nav-auth__btn">Uitloggen</button>`;
     document.getElementById('admin-fab').style.display = 'block';
     // Show the edit-actions column header in the matches table
-    document.getElementById('matches-actions-th').classList.remove('d-none');
+    document.getElementById('matches-actions-th')?.classList.remove('d-none');
     await guLoadPlayers();  // pre-load players for the panel
   } else {
     navAuth.innerHTML =
-      `<button onclick="signOut()" class="btn btn-outline-light btn-sm">Uitloggen</button>`;
+      `<button type="button" onclick="signOut()" class="nav-auth__btn">Uitloggen</button>`;
   }
 }
 
@@ -107,12 +107,22 @@ function renderSeasonButtons() {
        ${s.naam}
      </button>`
   ).join('');
-  container.innerHTML = allBtn + seasonBtns;
+  // "Alle seizoenen" only makes sense where the player-stats table is shown
+  container.innerHTML = (document.getElementById('stats-tbody') ? allBtn : '') + seasonBtns;
 }
 
 async function selectSeason_id(id) {
   const season = allSeasons.find(s => s.id === id);
   if (season) await selectSeason(season);
+}
+
+// Show or hide the season-only sections (laatste 5 + wedstrijden)
+function setSeasonSections(show) {
+  ['sec-last5', 'sec-matches'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.hidden = !show;
+  });
+  document.getElementById('main')?.classList.toggle('is-all-seasons', !show);
 }
 
 async function selectAllSeasons() {
@@ -126,11 +136,14 @@ async function selectAllSeasons() {
     b.classList.toggle('active',               active);
     b.classList.toggle('btn-danger',           active);
     b.classList.toggle('btn-outline-secondary', !active);
+    b.setAttribute('aria-pressed', active ? 'true' : 'false');
   });
 
-  // Hide matches + standings tabs (not relevant for all-seasons view)
-  document.getElementById('matches-tbody') && (document.getElementById('matches-tbody').innerHTML =
-    '<tr><td colspan="6" class="text-center text-muted py-3">Selecteer een seizoen voor de wedstrijden.</td></tr>');
+  // All seasons: only the player-stats table is shown
+  setSeasonSections(false);
+  const sumEl = document.getElementById('season-summary');
+  if (sumEl) sumEl.innerHTML = '';
+  loadAllSummary();
   const standEl = document.getElementById('standings-body');
   if (standEl) standEl.innerHTML = '<tr><td colspan="6" class="text-center text-muted py-3">Selecteer een seizoen voor de stand.</td></tr>';
 
@@ -150,7 +163,10 @@ async function selectSeason(season) {
     b.classList.toggle('active',              active);
     b.classList.toggle('btn-danger',          active);
     b.classList.toggle('btn-outline-secondary', !active);
+    b.setAttribute('aria-pressed', active ? 'true' : 'false');
   });
+
+  setSeasonSections(true);
 
   showSpinner(true);
   await Promise.all([
@@ -304,6 +320,7 @@ async function loadAllStats() {
 
 function renderStats() {
   const tbody = document.getElementById('stats-tbody');
+  if (!tbody) return;   // page without the player-stats table (data still feeds the admin panel)
   if (!statsData.length) {
     tbody.innerHTML = '<tr><td colspan="9" class="text-center text-muted py-4">Geen data voor dit seizoen.</td></tr>';
     return;
@@ -396,71 +413,118 @@ document.querySelectorAll('th.sortable').forEach(th => {
   });
 });
 
-// ── Matches ───────────────────────────────────────────────────
+// ── Matches (wedstrijdhistoriek) ──────────────────────────────
+const RESULT_LABEL = { w: 'Gewonnen', g: 'Gelijk', v: 'Verloren' };
+
 async function loadMatches(seasonId) {
-  const { data } = await supabaseClient
+  const list  = document.getElementById('matches-list');
+  const sumEl = document.getElementById('season-summary');
+  if (!list) return;
+
+  const { data, error } = await supabaseClient
     .from('matches').select('*').eq('season_id', seasonId).order('datum', { ascending: false });
 
-  const tbody = document.getElementById('matches-tbody');
-  const cols = isAdmin ? 6 : 5;
-  if (!data || !data.length) {
-    tbody.innerHTML = `<tr><td colspan="${cols}" class="text-center text-muted py-3">Geen wedstrijden gevonden.</td></tr>`;
+  if (error) {
+    list.innerHTML = `<li class="match-empty text-danger">Kon wedstrijden niet laden: ${escHtml(error.message)}</li>`;
     return;
   }
-  tbody.innerHTML = data.map(m => {
+  if (!data || !data.length) {
+    list.innerHTML = '<li class="match-empty">Geen wedstrijden gevonden.</li>';
+    if (sumEl) sumEl.innerHTML = '';
+    return;
+  }
+
+  const sum = summarizeMatches(data);
+
+  list.innerHTML = data.map(m => {
     const sd = m.score_dodeka, st = m.score_tegenstander;
-    const has = sd !== null && st !== null;
+    const has = sd !== null && sd !== undefined && st !== null && st !== undefined;
+    const u = m.uitslag || '';
+    const forfait = u.startsWith('f');
+    // Use the stored uitslag (handles forfait); fall back to the score
+    const base = u ? (forfait ? u[1] : u) : (has ? (sd > st ? 'w' : sd === st ? 'g' : 'v') : '');
+
     const datum = m.datum
       ? new Date(m.datum).toLocaleDateString('nl-BE', { day: '2-digit', month: '2-digit', year: 'numeric' })
       : '?';
-
-    // Score in conventional format: home team first
-    // Home game: Dodeka – tegenstander; Away game: tegenstander – Dodeka
-    const scoreDisplay = has
-      ? (m.is_thuis ? `${sd}–${st}` : `${st}–${sd}`)
-      : '<span class="text-muted">–</span>';
-
-    // Result badge — use stored uitslag field (handles forfait correctly)
-    let resultBadge = '<span class="text-muted">–</span>';
-    const u = m.uitslag;
-    if (u) {
-      const forfait = u.startsWith('f');
-      const base    = forfait ? u[1] : u;   // 'w', 'v' or 'g'
-      const label   = base === 'w' ? 'W' : base === 'v' ? 'V' : 'G';
-      if (forfait) {
-        resultBadge = `<span class="badge" style="background:#6f42c1">${label} – forfait</span>`;
-      } else {
-        const cls = base === 'w' ? 'bg-success' : base === 'v' ? 'bg-danger' : 'bg-warning text-dark';
-        resultBadge = `<span class="badge ${cls}">${label}</span>`;
-      }
-    } else if (has) {
-      // Fallback: derive from score if uitslag not set
-      if (sd > st) resultBadge = '<span class="badge bg-success">W</span>';
-      else if (sd === st) resultBadge = '<span class="badge bg-warning text-dark">G</span>';
-      else resultBadge = '<span class="badge bg-danger">V</span>';
-    }
-
+    const opp   = escHtml(m.tegenstander);
+    // Conventional order: home team first
+    const teams = m.is_thuis ? `Dodeka – ${opp}` : `${opp} – Dodeka`;
+    const score = has ? (m.is_thuis ? `${sd}–${st}` : `${st}–${sd}`) : '–';
+    const label = RESULT_LABEL[base]
+      ? RESULT_LABEL[base] + (forfait ? ' (forfait)' : '')
+      : 'Nog te spelen';
+    const friendly = m.is_friendly
+      ? ' <span class="match__tag" title="Telt niet mee in de statistieken">Vriendschappelijk</span>'
+      : '';
     const editBtn = isAdmin
-      ? `<td class="text-center">
-           <button class="btn btn-sm btn-outline-secondary py-0 px-2"
-                   onclick="event.stopPropagation(); guOpenMatch('${m.id}')" title="Statistieken bewerken">✏</button>
-         </td>`
+      ? `<button type="button" class="match__edit" onclick="guOpenMatch('${m.id}')"
+                 title="Statistieken bewerken" aria-label="Statistieken bewerken: ${datum} ${opp}">✏</button>`
       : '';
-    const friendlyBadge = m.is_friendly
-      ? ' <span class="badge bg-info text-dark" title="Vriendschappelijke wedstrijd – telt niet mee in de statistieken">Vriendschappelijk</span>'
-      : '';
-    return `<tr class="match-row${m.is_friendly ? ' table-light text-muted' : ''}" tabindex="0" role="button"
-               aria-expanded="false" data-match-id="${m.id}" data-played="${has ? '1' : '0'}"
-               onclick="toggleMatchDetail(this)"
-               onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggleMatchDetail(this); }">
-      <td style="white-space:nowrap"><span class="chev" aria-hidden="true">›</span> ${datum}</td>
-      <td>${m.tegenstander}${friendlyBadge}</td>
-      <td class="text-center">${scoreDisplay}</td>
-      <td class="text-center"><small>${m.is_thuis ? '🏠' : '🚌'}</small></td>
-      <td class="text-center">${resultBadge}</td>
-      ${editBtn}
-    </tr>`;
+
+    return `<li class="match${m.is_friendly ? ' match--friendly' : ''}">
+      <div class="match__head">
+        <button type="button" class="match__toggle" aria-expanded="false" aria-controls="md-${m.id}"
+                data-match-id="${m.id}" data-played="${has ? '1' : '0'}" onclick="toggleMatchDetail(this)">
+          <span class="match__date">${datum}<small>${m.is_thuis ? 'Thuis' : 'Uit'}</small></span>
+          <span class="match__teams">${teams}${friendly}</span>
+          <span class="match__score">${score}</span>
+          <span class="match__result match__result--${RESULT_LABEL[base] ? base : 'open'}">${label}</span>
+          <span class="match__chev" aria-hidden="true">+</span>
+        </button>
+        ${editBtn}
+      </div>
+      <div class="match__detail" id="md-${m.id}" hidden></div>
+    </li>`;
   }).join('');
+
+  renderSeasonSummary(sum, false);
+}
+
+// ── Seizoensoverzicht (gespeeld, W/G/V, doelpunten, punten) ──
+// Punten: gewonnen = 3, gelijk = 1, verloren = 0. Vriendschappelijke
+// wedstrijden en wedstrijden zonder score tellen niet mee.
+function matchBase(m) {
+  const sd = m.score_dodeka, st = m.score_tegenstander;
+  const has = sd !== null && sd !== undefined && st !== null && st !== undefined;
+  const u = m.uitslag || '';
+  const base = u ? (u.startsWith('f') ? u[1] : u) : (has ? (sd > st ? 'w' : sd === st ? 'g' : 'v') : '');
+  return { has, base, sd, st };
+}
+
+function summarizeMatches(matches) {
+  const sum = { played: 0, w: 0, g: 0, v: 0, gf: 0, ga: 0 };
+  (matches || []).forEach(m => {
+    const { has, base, sd, st } = matchBase(m);
+    if (has && !m.is_friendly && RESULT_LABEL[base]) {
+      sum.played++; sum[base]++; sum.gf += sd; sum.ga += st;
+    }
+  });
+  return sum;
+}
+
+function renderSeasonSummary(sum, withAverage) {
+  const sumEl = document.getElementById('season-summary');
+  if (!sumEl) return;
+  const punten = sum.w * 3 + sum.g;
+  const gem = sum.played ? (punten / sum.played).toLocaleString('nl-BE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '–';
+  sumEl.innerHTML = `
+    <div><b>${sum.played}</b><span>${withAverage ? 'Wedstrijden' : 'Gespeeld'}</span></div>
+    <div><b class="is-w">${sum.w}</b><span>Gewonnen</span></div>
+    <div><b>${sum.g}</b><span>Gelijk</span></div>
+    <div><b class="is-v">${sum.v}</b><span>Verloren</span></div>
+    <div><b>${sum.gf}<small> – ${sum.ga}</small></b><span>Doelpunten voor – tegen</span></div>
+    <div><b class="is-pts">${punten}</b><span>Punten</span></div>
+    ${withAverage ? `<div><b>${gem}</b><span>Punten per wedstrijd</span></div>` : ''}`;
+}
+
+// Totaal over alle seizoenen
+async function loadAllSummary() {
+  const { data, error } = await supabaseClient
+    .from('matches').select('score_dodeka, score_tegenstander, uitslag, is_friendly');
+  if (error) { console.error('Overzicht alle seizoenen:', error.message); return; }
+  if (currentSeason) return;   // intussen een ander seizoen gekozen
+  renderSeasonSummary(summarizeMatches(data), true);
 }
 
 // Open the modal pre-selected on a specific match (from the edit button)
@@ -496,21 +560,18 @@ async function getPlayerNames() {
   return playerNameCache;
 }
 
-async function toggleMatchDetail(row) {
-  const next = row.nextElementSibling;
-  if (next && next.classList.contains('match-detail')) {
-    next.remove();
-    row.setAttribute('aria-expanded', 'false');
-    return;
-  }
+async function toggleMatchDetail(btn) {
+  const detail = document.getElementById(btn.getAttribute('aria-controls'));
+  if (!detail) return;
+  const open = btn.getAttribute('aria-expanded') === 'true';
+  btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+  btn.querySelector('.match__chev').textContent = open ? '+' : '−';
+  btn.closest('.match').classList.toggle('is-open', !open);
+  detail.hidden = open;
+  if (open || detail.dataset.loaded) return;
 
-  const matchId = row.dataset.matchId;
-  const cols    = row.children.length;
-  const detail  = document.createElement('tr');
-  detail.className = 'match-detail';
-  detail.innerHTML = `<td colspan="${cols}"><span class="text-muted small">Laden…</span></td>`;
-  row.after(detail);
-  row.setAttribute('aria-expanded', 'true');
+  detail.innerHTML = '<p class="match__note">Laden…</p>';
+  const matchId = btn.dataset.matchId;
 
   const [names, doelRes, assRes, kaartRes] = await Promise.all([
     getPlayerNames(),
@@ -521,38 +582,44 @@ async function toggleMatchDetail(row) {
 
   const err = doelRes.error || assRes.error || kaartRes.error;
   if (err) {
-    detail.firstElementChild.innerHTML =
-      `<span class="text-danger small">Kon details niet laden: ${escHtml(err.message)}</span>`;
+    detail.innerHTML = `<p class="match__note text-danger">Kon details niet laden: ${escHtml(err.message)}</p>`;
     return;
   }
+  detail.dataset.loaded = '1';
 
   const naam = id => escHtml(names[id] || 'Onbekende speler');
-  const fmt  = (id, n) => n > 1 ? `${naam(id)} <span class="text-muted">×${n}</span>` : naam(id);
-  const sortByName = (a, b) => (names[a.player_id] || '').localeCompare(names[b.player_id] || '', 'nl');
+  const fmt  = (id, n) => n > 1 ? `${naam(id)} <span class="match__x">(${n}x)</span>` : naam(id);
+  const byName = (a, b) => (names[a.player_id] || '').localeCompare(names[b.player_id] || '', 'nl');
 
-  const goals   = (doelRes.data  || []).filter(r => r.aantal > 0).sort(sortByName).map(r => fmt(r.player_id, r.aantal));
-  const assists = (assRes.data   || []).filter(r => r.aantal > 0).sort(sortByName).map(r => fmt(r.player_id, r.aantal));
-  const geel    = (kaartRes.data || []).filter(r => r.geel > 0).sort(sortByName).map(r => fmt(r.player_id, r.geel));
-  const rood    = (kaartRes.data || []).filter(r => r.rood > 0).sort(sortByName).map(r => fmt(r.player_id, r.rood));
+  const goals   = (doelRes.data  || []).filter(r => r.aantal > 0).sort(byName).map(r => fmt(r.player_id, r.aantal));
+  const assists = (assRes.data   || []).filter(r => r.aantal > 0).sort(byName).map(r => fmt(r.player_id, r.aantal));
+  const geel    = (kaartRes.data || []).filter(r => r.geel > 0).sort(byName).map(r => fmt(r.player_id, r.geel));
+  const rood    = (kaartRes.data || []).filter(r => r.rood > 0).sort(byName).map(r => fmt(r.player_id, r.rood));
 
   if (!goals.length && !assists.length && !geel.length && !rood.length) {
-    detail.firstElementChild.innerHTML = `<span class="text-muted">${
-      row.dataset.played === '1'
+    detail.innerHTML = `<p class="match__note">${
+      btn.dataset.played === '1'
         ? 'Voor deze wedstrijd zijn geen details per speler beschikbaar.'
-        : 'Deze wedstrijd moet nog gespeeld worden.'}</span>`;
+        : 'Deze wedstrijd moet nog gespeeld worden.'}</p>`;
     return;
   }
 
-  const block = (title, items) => `<div><h4>${title}</h4>${
-    items.length ? `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>` : '<p class="none mb-0">—</p>'}</div>`;
+  const panel = (cls, title, items, none) => `<div class="match__panel match__panel--${cls}">
+      <h3>${title}</h3>
+      ${items.length ? `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>` : `<p>${none}</p>`}
+    </div>`;
 
-  detail.firstElementChild.innerHTML = `<div class="match-detail-grid">
-    ${block('Doelpunten', goals)}${block('Assists', assists)}${block('Gele kaarten', geel)}${block('Rode kaarten', rood)}
+  detail.innerHTML = `<div class="match__panels">
+    ${panel('goals', 'Doelpunten', goals, 'Geen doelpunten')}
+    ${panel('assists', 'Assists', assists, 'Geen assists')}
+    ${panel('yellow', 'Gele kaarten', geel, 'Geen')}
+    ${panel('red', 'Rode kaarten', rood, 'Geen')}
   </div>`;
 }
 
 // ── Standings ─────────────────────────────────────────────────
 async function loadStandings(seasonId) {
+  if (!document.getElementById('standings-container')) return;
   const { data } = await supabaseClient
     .from('standings').select('*').eq('season_id', seasonId).order('positie');
 
@@ -714,10 +781,10 @@ function guSetThuis(val) {
 
 /// Attendance options: label, icon, color
 const GU_STATUSES = [
-  { v: 'volledig',    label: 'Volledig',    icon: '✅', color: '#198754' },
-  { v: 'gewisseld',   label: 'Gewisseld',   icon: '🔄', color: '#0d6efd' },
-  { v: 'toeschouwer', label: 'Toeschouwer', icon: '👁', color: '#6f42c1' },
-  { v: 'keeper',      label: 'Keeper',      icon: '🧤', color: '#fd7e14' },
+  { v: 'volledig',    label: 'Volledig',    icon: '✅', color: '#2E8B57' },
+  { v: 'gewisseld',   label: 'Gewisseld',   icon: '🔄', color: '#3C8DBC' },
+  { v: 'toeschouwer', label: 'Toeschouwer', icon: '👁', color: '#7E57C2' },
+  { v: 'keeper',      label: 'Keeper',      icon: '🧤', color: '#D9822B' },
 ];
 
 // ── Combined attendance + stats table ────────────────────────
@@ -744,11 +811,10 @@ function guRenderTable() {
 
   div.innerHTML = `
     <div id="gu-summary"
-         style="position:sticky;top:-1rem;z-index:20;background:#fff;margin:0 -1rem .5rem;padding:.5rem 1rem;
-                border-bottom:2px solid #a00a30;box-shadow:0 2px 4px rgba(0,0,0,.08)"></div>
+         class="gu-summary"></div>
     <div class="table-responsive">
-      <table class="table table-sm table-bordered mb-2" style="font-size:.82rem">
-        <thead style="background:#a00a30;color:#fff">
+      <table class="table table-sm gu-grid mb-2">
+        <thead>
           <tr>
             <th style="min-width:110px">Speler</th>
             <th class="text-center" style="white-space:nowrap"
@@ -768,24 +834,24 @@ function guRenderTable() {
             const s = guAttendance[p.id] || null;
             const canPlay = ['volledig','gewisseld','keeper','aanwezig'].includes(s);
             const dis = canPlay ? '' : 'disabled';
-            const inputStyle = `width:38px;margin:auto${canPlay ? '' : ';background:#eee'}`;
+            const inputStyle = 'width:40px;margin:auto';
             const aanwBtns = GU_STATUSES.map(({ v, label, icon, color }) => {
               const active = s === v;
               return `<button type="button"
-                style="width:26px;height:26px;border-radius:5px;border:1px solid ${active ? color : '#ccc'};
-                       background:${active ? color : '#fff'};color:${active ? '#fff' : '#888'};
+                style="width:26px;height:26px;border-radius:5px;border:1px solid ${active ? color : 'rgba(110,100,105,.35)'};
+                       background:${active ? color : 'transparent'};color:${active ? '#fff' : '#6B6166'};
                        font-size:.7rem;padding:0;line-height:1;"
                 title="${label}" onclick="guToggleAanw('${p.id}','${v}')">${icon}</button>`;
             }).join('');
             const aangemeld = guAangemeld.has(p.id);
             const ws = wisselByPlayer[p.id];
             const wPct = ws?.wissel_pct;
-            const wColor = wPct == null ? '#999' : wPct >= 50 ? '#dc3545' : wPct >= 25 ? '#fd7e14' : '#198754';
+            const wColor = wPct == null ? '#6B6166' : wPct >= 50 ? '#A00A30' : wPct >= 25 ? '#A86A12' : '#1F6E96';
             const wTip = ws ? `${ws.gewisseld} keer gewisseld op ${ws.gespeeld} gespeelde matchen dit seizoen`
                             : 'Nog niet gespeeld dit seizoen';
             return `<tr>
               <td style="min-width:110px;font-size:.9rem;vertical-align:middle;white-space:nowrap;
-                         ${aangemeld ? 'background:#e8f5e9;font-weight:600' : ''}">${p.naam}</td>
+                         ${aangemeld ? 'background:rgba(124,200,238,.22);font-weight:600' : ''}">${escHtml(p.naam)}</td>
               <td class="text-center" style="vertical-align:middle">
                 <input type="checkbox" ${aangemeld ? 'checked' : ''} ${guAanmeldOk ? '' : 'disabled'}
                        title="${guAanmeldOk ? 'Aangemeld voor deze match' : 'Voer eerst add_aanmeldingen.sql uit in Supabase'}"
@@ -861,7 +927,7 @@ function guUpdateTotals() {
     const ok    = goals === score;
     const tip   = ok ? 'Doelpunten komen overeen met de score'
                      : `Opgelet: ${goals} doelpunt(en) aangeduid, maar Dodeka scoorde ${score} (eigen doelpunt tegenstander?)`;
-    goalCell = `<span title="${tip}" style="color:${ok ? '#198754' : '#fd7e14'}">${goals}<span style="font-weight:400">/${score}</span>${ok ? '' : ' ⚠️'}</span>`;
+    goalCell = `<span title="${tip}" style="color:${ok ? '#1F6E96' : '#A86A12'}">${goals}<span style="font-weight:400">/${score}</span>${ok ? '' : ' ⚠️'}</span>`;
   }
 
   const statusBits = GU_STATUSES
@@ -1072,6 +1138,7 @@ const LAST5_STATUS_META = {
 const LAST5_PLAYED_STATUSES = ['volledig', 'gewisseld', 'keeper'];
 
 async function loadLast5() {
+  if (!document.getElementById('last5-list')) return;
   if (last5Loading) return;
   last5Loading = true;
   const listEl = document.getElementById('last5-list');
@@ -1168,6 +1235,7 @@ async function loadLast5() {
 
 function renderLast5() {
   const listEl = document.getElementById('last5-list');
+  if (!listEl) return;
   if (!last5Data || !last5Data.length) {
     listEl.innerHTML = '<p class="text-muted small mb-0">Geen spelers gevonden.</p>';
     return;
@@ -1291,13 +1359,15 @@ function showDbError(msg) {
   const el = document.getElementById('db-error-msg');
   if (msg) el.innerHTML = `<strong>Fout:</strong> ${msg}`;
   el.classList.remove('d-none');
-  document.getElementById('stats-tbody').innerHTML =
+  const tbody = document.getElementById('stats-tbody');
+  if (tbody) tbody.innerHTML =
     '<tr><td colspan="7" class="text-center text-muted py-4">Geen data beschikbaar.</td></tr>';
 }
 
 function showError(msg) {
   console.error(msg);
-  document.getElementById('stats-tbody').innerHTML =
+  const tbody = document.getElementById('stats-tbody');
+  if (tbody) tbody.innerHTML =
     `<tr><td colspan="7" class="text-center text-danger py-4">${msg}</td></tr>`;
 }
 
@@ -1339,13 +1409,12 @@ function plRender() {
   }
 
   div.innerHTML = sorted.map(p => `
-    <div class="d-flex align-items-center justify-content-between py-2 border-bottom gap-2">
+    <div class="pl-row">
       <div style="min-width:0;flex:1">
-        <span class="fw-semibold" style="font-size:.88rem">${p.naam}</span>
+        <span class="fw-semibold" style="font-size:.95rem">${escHtml(p.naam)}</span>
         ${p.nummer ? `<span class="text-muted ms-1" style="font-size:.78rem">#${p.nummer}</span>` : ''}
       </div>
-      <button class="btn btn-sm flex-shrink-0 ${p.active ? 'btn-success' : 'btn-outline-secondary'}"
-              style="min-width:88px"
+      <button type="button" class="pl-toggle${p.active ? ' is-active' : ''}"
               onclick="plToggle('${p.id}', ${p.active})">
         ${p.active ? '✓ Actief' : '✗ Inactief'}
       </button>
