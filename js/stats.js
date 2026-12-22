@@ -399,7 +399,7 @@ document.querySelectorAll('th.sortable').forEach(th => {
 // ── Matches ───────────────────────────────────────────────────
 async function loadMatches(seasonId) {
   const { data } = await supabaseClient
-    .from('matches').select('*').eq('season_id', seasonId).order('datum');
+    .from('matches').select('*').eq('season_id', seasonId).order('datum', { ascending: false });
 
   const tbody = document.getElementById('matches-tbody');
   const cols = isAdmin ? 6 : 5;
@@ -443,14 +443,17 @@ async function loadMatches(seasonId) {
     const editBtn = isAdmin
       ? `<td class="text-center">
            <button class="btn btn-sm btn-outline-secondary py-0 px-2"
-                   onclick="guOpenMatch('${m.id}')" title="Statistieken bewerken">✏</button>
+                   onclick="event.stopPropagation(); guOpenMatch('${m.id}')" title="Statistieken bewerken">✏</button>
          </td>`
       : '';
     const friendlyBadge = m.is_friendly
       ? ' <span class="badge bg-info text-dark" title="Vriendschappelijke wedstrijd – telt niet mee in de statistieken">Vriendschappelijk</span>'
       : '';
-    return `<tr${m.is_friendly ? ' class="table-light text-muted"' : ''}>
-      <td style="white-space:nowrap">${datum}</td>
+    return `<tr class="match-row${m.is_friendly ? ' table-light text-muted' : ''}" tabindex="0" role="button"
+               aria-expanded="false" data-match-id="${m.id}" data-played="${has ? '1' : '0'}"
+               onclick="toggleMatchDetail(this)"
+               onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggleMatchDetail(this); }">
+      <td style="white-space:nowrap"><span class="chev" aria-hidden="true">›</span> ${datum}</td>
       <td>${m.tegenstander}${friendlyBadge}</td>
       <td class="text-center">${scoreDisplay}</td>
       <td class="text-center"><small>${m.is_thuis ? '🏠' : '🚌'}</small></td>
@@ -476,6 +479,77 @@ async function guOpenMatch(matchId) {
 }
 
 let guPendingMatchId = null;  // set by guOpenMatch, consumed by guOpen
+
+// ── Match details (klik op een wedstrijd) ─────────────────────
+let playerNameCache = null;   // player_id → naam
+
+function escHtml(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c =>
+    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+async function getPlayerNames() {
+  if (playerNameCache) return playerNameCache;
+  const { data } = await supabaseClient.from('players').select('id, naam');
+  playerNameCache = {};
+  (data || []).forEach(p => { playerNameCache[p.id] = p.naam; });
+  return playerNameCache;
+}
+
+async function toggleMatchDetail(row) {
+  const next = row.nextElementSibling;
+  if (next && next.classList.contains('match-detail')) {
+    next.remove();
+    row.setAttribute('aria-expanded', 'false');
+    return;
+  }
+
+  const matchId = row.dataset.matchId;
+  const cols    = row.children.length;
+  const detail  = document.createElement('tr');
+  detail.className = 'match-detail';
+  detail.innerHTML = `<td colspan="${cols}"><span class="text-muted small">Laden…</span></td>`;
+  row.after(detail);
+  row.setAttribute('aria-expanded', 'true');
+
+  const [names, doelRes, assRes, kaartRes] = await Promise.all([
+    getPlayerNames(),
+    supabaseClient.from('doelpunten').select('player_id, aantal').eq('match_id', matchId),
+    supabaseClient.from('assists').select('player_id, aantal').eq('match_id', matchId),
+    supabaseClient.from('kaarten').select('player_id, geel, rood').eq('match_id', matchId),
+  ]);
+
+  const err = doelRes.error || assRes.error || kaartRes.error;
+  if (err) {
+    detail.firstElementChild.innerHTML =
+      `<span class="text-danger small">Kon details niet laden: ${escHtml(err.message)}</span>`;
+    return;
+  }
+
+  const naam = id => escHtml(names[id] || 'Onbekende speler');
+  const fmt  = (id, n) => n > 1 ? `${naam(id)} <span class="text-muted">×${n}</span>` : naam(id);
+  const sortByName = (a, b) => (names[a.player_id] || '').localeCompare(names[b.player_id] || '', 'nl');
+
+  const goals   = (doelRes.data  || []).filter(r => r.aantal > 0).sort(sortByName).map(r => fmt(r.player_id, r.aantal));
+  const assists = (assRes.data   || []).filter(r => r.aantal > 0).sort(sortByName).map(r => fmt(r.player_id, r.aantal));
+  const geel    = (kaartRes.data || []).filter(r => r.geel > 0).sort(sortByName).map(r => fmt(r.player_id, r.geel));
+  const rood    = (kaartRes.data || []).filter(r => r.rood > 0).sort(sortByName).map(r => fmt(r.player_id, r.rood));
+
+  if (!goals.length && !assists.length && !geel.length && !rood.length) {
+    detail.firstElementChild.innerHTML = `<span class="text-muted">${
+      row.dataset.played === '1'
+        ? 'Voor deze wedstrijd zijn geen details per speler beschikbaar.'
+        : 'Deze wedstrijd moet nog gespeeld worden.'}</span>`;
+    return;
+  }
+
+  const block = (title, items) => `<div><h4>${title}</h4>${
+    items.length ? `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>` : '<p class="none mb-0">—</p>'}</div>`;
+
+  detail.firstElementChild.innerHTML = `<div class="match-detail-grid">
+    ${block('Doelpunten', goals)}${block('Assists', assists)}${block('Gele kaarten', geel)}${block('Rode kaarten', rood)}
+  </div>`;
+}
 
 // ── Standings ─────────────────────────────────────────────────
 async function loadStandings(seasonId) {

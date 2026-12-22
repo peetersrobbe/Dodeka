@@ -1,324 +1,240 @@
 <!DOCTYPE html>
 <html lang="nl">
-
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGH4PRHD3B"></script>
-    <script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGH4PRHD3B"></script>
+  <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-
     gtag('config', 'G-YGH4PRHD3B');
-    </script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2405474089128760"
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2405474089128760"
     crossorigin="anonymous"></script>
-	<meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-	<!-- CSS only -->
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
-		integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
-	<link rel="stylesheet" href="style.css">
-	<title>Dodeka Sport</title>
-    <link rel="shortcut icon" href="Afbeeldingen\Logo met kantjes klein.png" type="image/gif">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="De selectie van Dodeka Sport.">
+  <meta name="theme-color" content="#0E080B">
+  <title>Spelers – Dodeka Sport</title>
+  <link rel="icon" href="Afbeeldingen/web/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300;0,400;0,600;1,300;1,500&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/olympus.css">
 </head>
+<body class="olympus">
+<a class="skip-link" href="#main">Naar de inhoud</a>
+<header class="site-header is-overlay">
+  <a href="index.html" class="brand" aria-label="Dodeka Sport – home">
+    <img src="Afbeeldingen/web/logo.png" alt="" width="52" height="44">
+    <span>DODEKA</span>
+  </a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Hoofdmenu">
+    <a href="historie.html">Historie</a>
+    <a href="spelers.html" aria-current="page">Spelers</a>
+    <a href="statistieken.html">Statistieken</a>
+    <a href="sponsors.html">Sponsors</a>
+    <a href="bestuur.html">Bestuur</a>
+    <a href="HallOfFame.html">Hall of Fame</a>
+    <a href="nieuws.html">Nieuws</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
 
-<body>
-<!--navbar-->
-<nav class="navbar navbar-custom navbar-dark navbar-expand-lg py-3 fixed-top text-light">
-    <div class="container">
-        <a href="#" class="navbar-brand">
-            <h1>DODEKA.</h1>
-        </a>
+<main id="main">
+<section class="hero hero--photo" style="--hero-img:url('/Afbeeldingen/web/teamfoto.jpg')">
+  <div class="hero__ghost" aria-hidden="true">ΠΑΙΚΤΕΣ</div>
+  <div class="hero__inner">
+    <p class="eyebrow">De selectie · seizoen 2025–2026</p>
+    <h1>Spelers.</h1>
+    <p class="lead">28 spelers in vier linies, één coach en drie spelers met 100 caps voor Dodeka.</p>
+  </div>
+</section>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+<div class="filterbar" role="group" aria-label="Filter op linie">
+  <button type="button" data-filter="alle" aria-pressed="true">Alle</button>
+  <button type="button" data-filter="keepers" aria-pressed="false">Keepers</button>
+  <button type="button" data-filter="verdediging" aria-pressed="false">Verdediging</button>
+  <button type="button" data-filter="middenveld" aria-pressed="false">Middenveld</button>
+  <button type="button" data-filter="aanval" aria-pressed="false">Aanval</button>
+  <button type="button" data-filter="coach" aria-pressed="false">Coach</button>
+</div>
 
-        <div class="collapse navbar-collapse" id="navmenu">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="historie.html" class="nav-link">Historie</a>
-                </li>
-                <li class="nav-item">
-                    <a href="spelers.html" class="nav-link">Spelers</a>
-                </li>
-				<li class="nav-item">
-					<a href="statistieken.html" class="nav-link">Statistieken</a>
-				</li>
-                <li class="nav-item">
-                    <a href="sponsors.html" class="nav-link">Sponsors</a>
-                </li>
-          <!--      <li class="nav-item">
-                    <a href="tickets.html" class="nav-link">Tickets</a>
-                </li> -->
-                <li class="nav-item">
-                    <a href="bestuur.html" class="nav-link">Bestuur</a>
-                </li>
-                <li class="nav-item">
-                    <a href="HallOfFame.html" class="nav-link">Hall of Fame</a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </li>
-                <li class="nav-item">
-                    <a href="nieuws.html" class="nav-link">Nieuws</a>
-                </li>
-            </ul>
-        </div>
-
+<div class="section section--tight">
+  <section class="line-block" data-line="keepers" aria-labelledby="lijn-keepers">
+    <div class="line-title"><h2 id="lijn-keepers">Keepers</h2><span>2 spelers</span></div>
+    <div class="player-grid">
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_patrick.jpg" alt="Filip &quot;Patrick&quot; Van Baelen" loading="lazy"><span class="player-card__badge">✦ 100 CAPS</span></div>
+        <figcaption><div class="player-card__pos">Keeper</div><div class="player-card__name">Filip <em>"Patrick"</em> Van Baelen</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_jaan.jpg" alt="Jaan Lacour" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Keeper</div><div class="player-card__name">Jaan Lacour</div></figcaption>
+      </figure>
     </div>
-</nav>
+  </section>
+  <section class="line-block" data-line="verdediging" aria-labelledby="lijn-verdediging">
+    <div class="line-title"><h2 id="lijn-verdediging">Verdediging</h2><span>10 spelers</span></div>
+    <div class="player-grid">
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_vince.jpg" alt="Vince &quot;Popo&quot; Vergult" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Vince <em>"Popo"</em> Vergult</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_roje.jpg" alt="Robbe &quot;Rojé&quot; Peeters" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Robbe <em>"Rojé"</em> Peeters</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_ewoud.jpg" alt="Ewoud Verhelst" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Ewoud Verhelst</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_jozef.jpg" alt="Stijn &quot;Jozef&quot; Roscam" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Stijn <em>"Jozef"</em> Roscam</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_wout.jpg" alt="Wout Van Den Bosch" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Rechtsachter</div><div class="player-card__name">Wout Van Den Bosch</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_kianu.jpg" alt="Kianu &quot;Keano&quot; Van der Keilen" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Kianu <em>"Keano"</em> Van der Keilen</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_anton.jpg" alt="Anton Vangramberen" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Anton Vangramberen</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><div class="player-card__placeholder"><img src="Afbeeldingen/web/logo.png" alt=""><span>FOTO VOLGT</span></div></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Sven Cornelis</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><div class="player-card__placeholder"><img src="Afbeeldingen/web/logo.png" alt=""><span>FOTO VOLGT</span></div></div>
+        <figcaption><div class="player-card__pos">Centrale verdediger</div><div class="player-card__name">Vincent Jaspers</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_mathijs.jpg" alt="Mathijs &quot;Mathibos&quot; Focquet" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Linksachter</div><div class="player-card__name">Mathijs <em>"Mathibos"</em> Focquet</div></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="line-block" data-line="middenveld" aria-labelledby="lijn-middenveld">
+    <div class="line-title"><h2 id="lijn-middenveld">Middenveld</h2><span>9 spelers</span></div>
+    <div class="player-grid">
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_vincent.jpg" alt="Vincent &quot;Vinnie bal&quot; Wauterickx" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale middenvelder</div><div class="player-card__name">Vincent <em>"Vinnie bal"</em> Wauterickx</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_tom.jpg" alt="Tom De Decker" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Spelverdeler</div><div class="player-card__name">Tom De Decker</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_arnaud.jpg" alt="Arnaud Claes" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Linkerflank</div><div class="player-card__name">Arnaud Claes</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_robbevdb.jpg" alt="Robbe Van Den Bosch" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale middenvelder</div><div class="player-card__name">Robbe Van Den Bosch</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_michael.jpg" alt="Michael Van Nimmen" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale middenvelder</div><div class="player-card__name">Michael Van Nimmen</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_xander.jpg" alt="Xander Peeters" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale middenvelder</div><div class="player-card__name">Xander Peeters</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_thomas.jpg" alt="Thomas Roef" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale middenvelder</div><div class="player-card__name">Thomas Roef</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_michiel.jpg" alt="Michiel Heps" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Centrale middenvelder</div><div class="player-card__name">Michiel Heps</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><div class="player-card__placeholder"><img src="Afbeeldingen/web/logo.png" alt=""><span>FOTO VOLGT</span></div></div>
+        <figcaption><div class="player-card__pos">Middenvelder</div><div class="player-card__name">Toon Missotten</div></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="line-block" data-line="aanval" aria-labelledby="lijn-aanval">
+    <div class="line-title"><h2 id="lijn-aanval">Aanval</h2><span>7 spelers</span></div>
+    <div class="player-grid">
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_kruse.jpg" alt="Wouter &quot;Kruse&quot; Kruse" loading="lazy"><span class="player-card__badge">✦ 100 CAPS</span></div>
+        <figcaption><div class="player-card__pos">Spits / spelverdeler</div><div class="player-card__name">Wouter <em>"Kruse"</em> Kruse</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_thijs.jpg" alt="Thijs Vermeulen" loading="lazy"><span class="player-card__badge">✦ 100 CAPS</span></div>
+        <figcaption><div class="player-card__pos">Flankaanvaller</div><div class="player-card__name">Thijs Vermeulen</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_mats.jpg" alt="Mats De Keersmaecker" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Flankaanvaller</div><div class="player-card__name">Mats De Keersmaecker</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_stanne.jpg" alt="Stanne De Hertogh" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Flankaanvaller</div><div class="player-card__name">Stanne De Hertogh</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><div class="player-card__placeholder"><img src="Afbeeldingen/web/logo.png" alt=""><span>FOTO VOLGT</span></div></div>
+        <figcaption><div class="player-card__pos">Flankaanvaller</div><div class="player-card__name">Rik De Landtsheer</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><div class="player-card__placeholder"><img src="Afbeeldingen/web/logo.png" alt=""><span>FOTO VOLGT</span></div></div>
+        <figcaption><div class="player-card__pos">Flankaanvaller / spits</div><div class="player-card__name">Olivier Peeters</div></figcaption>
+      </figure>
+      <figure class="player-card">
+        <div class="player-card__photo"><div class="player-card__placeholder"><img src="Afbeeldingen/web/logo.png" alt=""><span>FOTO VOLGT</span></div></div>
+        <figcaption><div class="player-card__pos">Flankaanvaller / spits</div><div class="player-card__name">Quynten Lepomme</div></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="line-block" data-line="coach" aria-labelledby="lijn-coach">
+    <div class="line-title"><h2 id="lijn-coach">Coach</h2><span>1 speler</span></div>
+    <div class="player-grid">
+      <figure class="player-card">
+        <div class="player-card__photo"><img src="Afbeeldingen/web/speler_jens.jpg" alt="Jens Vanlerberghe" loading="lazy"></div>
+        <figcaption><div class="player-card__pos">Coach</div><div class="player-card__name">Jens Vanlerberghe</div></figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
 
+</main>
 
-    <section>
-        <div class="container text-center">
-            <h1 class="m-4" style="color:#a00a30">Keepers</h1>
-            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4">
-                <div class="card" >
-                        <img src="Afbeeldingen\Te gebruiken\Patrick.jpg" class="card-img-top" alt="Patrick">
-                        <div class="card-body">
-                            <h5 class="card-title">Filip "Patrick" Van Baelen</h5>
-                                <h6 class="card-subtitle mb-2 text-muted">Keeper</h6>
-                        </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Jaan.jpg" class="card-img-top" alt="Jaan">
-                    <div class="card-body">
-                        <h5 class="card-title">Jaan Lacour</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Keeper</h6>
-                    </div>
-            </div>
-            </div>
-            <h1 class="m-4" style="color:#a00a30">Verdediging</h1>
-            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4">
-                <div class="card" >
-                        <img src="Afbeeldingen\vince_muur.JPG" class="card-img-top" alt="Popo">
-                        <div class="card-body">
-                            <h5 class="card-title">Vince "Popo" Vergult</h5>
-                                <h6 class="card-subtitle mb-2 text-muted">Centrale verdediger</h6>        
-                        </div>
-                </div>
-                <div class="card" >
-                        <img src="Afbeeldingen\rojé.jpg" class="card-img-top" alt="Rojé">
-                        <div class="card-body">
-                            <h5 class="card-title">Robbe "Rojé" Peeters</h5>
-                                <h6 class="card-subtitle mb-2 text-muted">Centrale verdediger</h6>    
-                        </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\ewoud.jpg" class="card-img-top" alt="Ewoud">
-                    <div class="card-body">
-                        <h5 class="card-title">Ewoud Verhelst</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale verdediger</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\jozef_muur.JPG" class="card-img-top" alt="Jozef">
-                    <div class="card-body">
-                        <h5 class="card-title">Stijn "Jozef" Roscam</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale verdediger</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\wout.jpg" class="card-img-top" alt="Wout">
-                    <div class="card-body">
-                        <h5 class="card-title">Wout Van Den Bosch</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Rechtsachter</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\kianu_muur.JPG" class="card-img-top" alt="Keano">
-                    <div class="card-body">
-                        <h5 class="card-title">Kianu "Keano" Van der Keilen</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale verdediger</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Frank.jpg" class="card-img-top" alt="Frank">
-                    <div class="card-body">
-                        <h5 class="card-title">Frank "De Tank" De Bie</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Linksachter</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Anton.jpg" class="card-img-top" alt="Anton">
-                    <div class="card-body">
-                        <h5 class="card-title">Anton Vangramberen</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale verdediger</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\no_image.png" class="card-img-top" alt="Sven">
-                    <div class="card-body">
-                        <h5 class="card-title">Sven Cornelis</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale verdediger</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\mathijs.jpg" class="card-img-top" alt="Mathijs">
-                    <div class="card-body">
-                        <h5 class="card-title">Mathijs "Mathibos" Focquet</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Rechtsachter</h6>    
-                    </div>
-                </div>
-            </div>
-            <h1 class="m-4" style="color:#a00a30">Middenveld</h1>
-            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4">
-                <div class="card" >
-                        <img src="Afbeeldingen\vincent_muur.JPG" class="card-img-top" alt="Vinnie">
-                        <div class="card-body">
-                            <h5 class="card-title">Vincent "Vinnie bal" Wauterickx</h5>
-                                <h6 class="card-subtitle mb-2 text-muted">Centrale middenvelder</h6>    
-                        </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\tom_muur.JPG" class="card-img-top" alt="Tom">
-                    <div class="card-body">
-                        <h5 class="card-title">Tom De decker</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Spelverdeler</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Arnaud.jpg" class="card-img-top" alt="Arnaud">
-                    <div class="card-body">
-                        <h5 class="card-title">Arnaud Claes</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Linkerflank</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\robbe_vdb_muur.JPG" class="card-img-top" alt="Robbe VDB">
-                    <div class="card-body">
-                        <h5 class="card-title">Robbe Van Den Bosch</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale middenvelder</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Michael.jpg" class="card-img-top" alt="Michael">
-                    <div class="card-body">
-                        <h5 class="card-title">Michael Van Nimmen</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale middenvelder</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Xander.jpg" class="card-img-top" alt="Xander">
-                    <div class="card-body">
-                        <h5 class="card-title">Xander Peeters</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale middenvelder</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Thomas.jpg" class="card-img-top" alt="Thomas">
-                    <div class="card-body">
-                        <h5 class="card-title">Thomas Roef</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale middenvelder</h6>    
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Michiel.jpg" class="card-img-top" alt="Michiel">
-                    <div class="card-body">
-                        <h5 class="card-title">Michiel Heps</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Centrale middenvelder</h6>    
-                    </div>
-                </div>
-            </div>
-            <h1 class="m-4" style="color:#a00a30">Aanval</h1>
-            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4">
-                <div class="card" >
-                        <img src="Afbeeldingen\kruse_muur.JPG" class="card-img-top" alt="Kruse">
-                        <div class="card-body">
-                            <h5 class="card-title">Wouter "Kruse" Kruse</h5>
-                                <h6 class="card-subtitle mb-2 text-muted">Spits / spelverdeler</h6>  
-                        </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Thijs_muur.JPG" class="card-img-top" alt="Thijs">
-                    <div class="card-body">
-                        <h5 class="card-title">Thijs Vermeulen</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Flankaanvaller</h6>  
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\Te gebruiken\Mats.jpg" class="card-img-top" alt="Mats">
-                    <div class="card-body">
-                        <h5 class="card-title">Mats De Keersmaecker</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Flankaanvaller</h6>  
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\stanne_muur.JPG" class="card-img-top" alt="Stanne">
-                    <div class="card-body">
-                        <h5 class="card-title">Stanne De Hertogh</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Flankaanvaller</h6>  
-                    </div>
-                </div>
-                <div class="card" >
-                    <img src="Afbeeldingen\no_image.png" class="card-img-top" alt="Rik">
-                    <div class="card-body">
-                        <h5 class="card-title">Rik De Landtsheer</h5>
-                            <h6 class="card-subtitle mb-2 text-muted">Flankaanvaller</h6>  
-                    </div>
-                </div>
-            </div>
-            <h1 class="m-4" style="color:#a00a30">Coach</h1>
-            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4">
-                <div class="card" >
-                        <img src="Afbeeldingen\Jens_muur.JPG" class="card-img-top" alt="Jens">
-                        <div class="card-body">
-                            <h5 class="card-title">Jens Vanlerberghe</h5>
-                                <h6 class="card-subtitle mb-2 text-muted">Coach</h6>  
-                        </div>
-                </div>
-            </div>
+<div class="ad-slot">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2405474089128760" data-ad-slot="8105635666"
+    data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
 
-          </div>
-    </section>
+<footer class="site-footer">
+  <div class="site-footer__cols">
+    <div class="site-footer__brand">
+      <img src="Afbeeldingen/web/logo.png" alt="" width="72" height="60">
+      <div><strong>ΦΙΛΙΑ</strong><span>Een ploeg van vrienden, voor vrienden.</span></div>
+    </div>
+    <div>
+      <h3>Thuismatchen</h3>
+      <address>Wilrijkse Pleinen<br>Antwerpen</address>
+    </div>
+    <div>
+      <h3>Secretariaat</h3>
+      <address>Vince Vergult<br><a href="tel:+32472233676">+32 472 23 36 76</a><br><a href="mailto:Vergult.vince@gmail.com">Vergult.vince@gmail.com</a></address>
+    </div>
+    <div>
+      <h3>Volg ons</h3>
+      <div class="col"><a href="https://facebook.com/dodekasport" target="_blank" rel="noopener">Facebook</a><br><a href="https://instagram.com/dodekasport" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+  <p class="site-footer__copy">Copyright &copy; 2024 Dodeka</p>
+</footer>
 
-
-	<!-- footer -->
-    <footer class="p-1 text-center footer-fixed-bottom">
-        <div class="container">
-            
-            <a href="https://facebook.com/dodekasport" target=”_blank”>
-                <svg src="Afbeeldingen\facebook_new.svg" width="16" height="16" class="bi bi-facebook" viewBox="0 0 16 16">
-                    <path
-                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
-                </svg>
-            </a>
-            <a href="https://instagram.com/dodekasport" target="_blank">
-                <svg src="Afbeeldingen\instagram_new.svg" width="16" height="16"  class="bi bi-instagram" viewBox="0 0 16 16">
-                    <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
-                </svg>
-            </a>
-            
-            <p class="lead" style="font-size:11px;">
-                Copyright &copy; 2024 Dodeka
-            </p>
-        </div>
-    </footer>
-
-	<!-- JavaScript Bundle with Popper -->
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
-		integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
-		crossorigin="anonymous"></script>
-    
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2405474089128760"
-     crossorigin="anonymous"></script>
-<!-- Add_1 -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2405474089128760"
-     data-ad-slot="8105635666"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+<script src="js/site.js"></script>
 </body>
-
-
 </html>
