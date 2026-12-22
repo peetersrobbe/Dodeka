@@ -769,3 +769,5 @@ body.olympus.is-light {
 @media (max-width: 359px) {
   .brand span { display: none; }   /* heel smalle schermen: enkel het logo */
 }
+
+.nobr { white-space: nowrap; }
